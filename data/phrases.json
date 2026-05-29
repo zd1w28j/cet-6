@@ -1,0 +1,6602 @@
+[
+  {
+    "id": "p1",
+    "chinese": "发挥重要作用",
+    "expressions": [
+      {
+        "en": "play a vital role in",
+        "level": "basic"
+      },
+      {
+        "en": "play an essential part in",
+        "level": "intermediate"
+      },
+      {
+        "en": "serve as a crucial driving force behind",
+        "level": "advanced"
+      }
+    ],
+    "example": "Technology plays a vital role in modern education.",
+    "category": "writing",
+    "theme": "technology",
+    "difficulty": 2
+  },
+  {
+    "id": "p2",
+    "chinese": "越来越重要",
+    "expressions": [
+      {
+        "en": "become increasingly important",
+        "level": "basic"
+      },
+      {
+        "en": "grow in significance by the day",
+        "level": "intermediate"
+      },
+      {
+        "en": "assume ever-greater relevance in",
+        "level": "advanced"
+      }
+    ],
+    "example": "Environmental protection has become increasingly important in recent decades.",
+    "category": "writing",
+    "theme": "environment",
+    "difficulty": 1
+  },
+  {
+    "id": "p3",
+    "chinese": "引起广泛关注",
+    "expressions": [
+      {
+        "en": "attract widespread attention",
+        "level": "basic"
+      },
+      {
+        "en": "draw considerable public concern",
+        "level": "intermediate"
+      },
+      {
+        "en": "spark intense scrutiny across society",
+        "level": "advanced"
+      }
+    ],
+    "example": "The issue of data privacy has drawn considerable public concern worldwide.",
+    "category": "writing",
+    "theme": "technology",
+    "difficulty": 2
+  },
+  {
+    "id": "p4",
+    "chinese": "产生深远影响",
+    "expressions": [
+      {
+        "en": "have a far-reaching impact on",
+        "level": "basic"
+      },
+      {
+        "en": "exert a profound influence over",
+        "level": "intermediate"
+      },
+      {
+        "en": "leave an enduring mark on the trajectory of",
+        "level": "advanced"
+      }
+    ],
+    "example": "The internet has exerted a profound influence over every aspect of modern life.",
+    "category": "writing",
+    "theme": "technology",
+    "difficulty": 2
+  },
+  {
+    "id": "p5",
+    "chinese": "不可忽视",
+    "expressions": [
+      {
+        "en": "cannot be ignored",
+        "level": "basic"
+      },
+      {
+        "en": "should not be overlooked",
+        "level": "intermediate"
+      },
+      {
+        "en": "demands urgent and serious attention",
+        "level": "advanced"
+      }
+    ],
+    "example": "The mental health of college students demands urgent and serious attention.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 1
+  },
+  {
+    "id": "p6",
+    "chinese": "采取措施",
+    "expressions": [
+      {
+        "en": "take measures to",
+        "level": "basic"
+      },
+      {
+        "en": "adopt effective strategies to",
+        "level": "intermediate"
+      },
+      {
+        "en": "implement concrete policies to address",
+        "level": "advanced"
+      }
+    ],
+    "example": "The government should adopt effective strategies to reduce carbon emissions.",
+    "category": "writing",
+    "theme": "environment",
+    "difficulty": 1
+  },
+  {
+    "id": "p7",
+    "chinese": "引起争议",
+    "expressions": [
+      {
+        "en": "cause controversy",
+        "level": "basic"
+      },
+      {
+        "en": "trigger heated debate over",
+        "level": "intermediate"
+      },
+      {
+        "en": "provoke polarized reactions regarding",
+        "level": "advanced"
+      }
+    ],
+    "example": "The use of AI in hiring has triggered heated debate over fairness and bias.",
+    "category": "writing",
+    "theme": "technology",
+    "difficulty": 2
+  },
+  {
+    "id": "p8",
+    "chinese": "面临挑战",
+    "expressions": [
+      {
+        "en": "face challenges",
+        "level": "basic"
+      },
+      {
+        "en": "be confronted with significant obstacles",
+        "level": "intermediate"
+      },
+      {
+        "en": "grapple with unprecedented difficulties",
+        "level": "advanced"
+      }
+    ],
+    "example": "Traditional industries are confronted with significant obstacles in the digital age.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p9",
+    "chinese": "促进发展",
+    "expressions": [
+      {
+        "en": "promote the development of",
+        "level": "basic"
+      },
+      {
+        "en": "accelerate the progress of",
+        "level": "intermediate"
+      },
+      {
+        "en": "catalyze the advancement of",
+        "level": "advanced"
+      }
+    ],
+    "example": "International exchange programs accelerate the progress of cultural understanding.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 1
+  },
+  {
+    "id": "p10",
+    "chinese": "解决这个问题",
+    "expressions": [
+      {
+        "en": "solve this problem",
+        "level": "basic"
+      },
+      {
+        "en": "address this issue",
+        "level": "intermediate"
+      },
+      {
+        "en": "tackle this challenge head-on",
+        "level": "advanced"
+      }
+    ],
+    "example": "Joint efforts are required to tackle this challenge head-on.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 1
+  },
+  {
+    "id": "p11",
+    "chinese": "提高效率",
+    "expressions": [
+      {
+        "en": "improve efficiency",
+        "level": "basic"
+      },
+      {
+        "en": "enhance productivity significantly",
+        "level": "intermediate"
+      },
+      {
+        "en": "streamline processes and maximize output",
+        "level": "advanced"
+      }
+    ],
+    "example": "Digital tools can enhance productivity significantly in the workplace.",
+    "category": "writing",
+    "theme": "technology",
+    "difficulty": 2
+  },
+  {
+    "id": "p12",
+    "chinese": "缓解压力",
+    "expressions": [
+      {
+        "en": "relieve stress",
+        "level": "basic"
+      },
+      {
+        "en": "alleviate psychological pressure",
+        "level": "intermediate"
+      },
+      {
+        "en": "mitigate the mounting burden of",
+        "level": "advanced"
+      }
+    ],
+    "example": "Regular exercise is an effective way to alleviate psychological pressure.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p13",
+    "chinese": "扩大视野",
+    "expressions": [
+      {
+        "en": "broaden one's horizons",
+        "level": "basic"
+      },
+      {
+        "en": "expand one's intellectual perspective",
+        "level": "intermediate"
+      },
+      {
+        "en": "gain exposure to a diverse range of ideas",
+        "level": "advanced"
+      }
+    ],
+    "example": "Traveling abroad helps young people broaden their horizons.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p14",
+    "chinese": "增强竞争力",
+    "expressions": [
+      {
+        "en": "enhance competitiveness",
+        "level": "basic"
+      },
+      {
+        "en": "sharpen one's competitive edge",
+        "level": "intermediate"
+      },
+      {
+        "en": "gain a decisive advantage in an increasingly fierce landscape",
+        "level": "advanced"
+      }
+    ],
+    "example": "Mastering foreign languages helps graduates sharpen their competitive edge.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p15",
+    "chinese": "满足需求",
+    "expressions": [
+      {
+        "en": "meet the needs of",
+        "level": "basic"
+      },
+      {
+        "en": "cater to the demands of",
+        "level": "intermediate"
+      },
+      {
+        "en": "satisfy the growing appetite for",
+        "level": "advanced"
+      }
+    ],
+    "example": "Online platforms cater to the demands of learners seeking flexible schedules.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p16",
+    "chinese": "适应社会",
+    "expressions": [
+      {
+        "en": "adapt to society",
+        "level": "basic"
+      },
+      {
+        "en": "integrate into the social fabric",
+        "level": "intermediate"
+      },
+      {
+        "en": "acclimate to the ever-changing social landscape",
+        "level": "advanced"
+      }
+    ],
+    "example": "Higher education should prepare students to integrate into the social fabric.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p17",
+    "chinese": "树立正确价值观",
+    "expressions": [
+      {
+        "en": "establish correct values",
+        "level": "basic"
+      },
+      {
+        "en": "cultivate a sound moral compass",
+        "level": "intermediate"
+      },
+      {
+        "en": "instill a robust ethical framework",
+        "level": "advanced"
+      }
+    ],
+    "example": "Schools bear the responsibility of cultivating a sound moral compass in students.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p18",
+    "chinese": "跟上时代步伐",
+    "expressions": [
+      {
+        "en": "keep pace with the times",
+        "level": "basic"
+      },
+      {
+        "en": "stay abreast of contemporary developments",
+        "level": "intermediate"
+      },
+      {
+        "en": "remain attuned to the evolving currents of the era",
+        "level": "advanced"
+      }
+    ],
+    "example": "Businesses must stay abreast of contemporary developments to remain competitive.",
+    "category": "writing",
+    "theme": "technology",
+    "difficulty": 2
+  },
+  {
+    "id": "p19",
+    "chinese": "缩小差距",
+    "expressions": [
+      {
+        "en": "narrow the gap",
+        "level": "basic"
+      },
+      {
+        "en": "bridge the disparity between",
+        "level": "intermediate"
+      },
+      {
+        "en": "close the widening chasm between",
+        "level": "advanced"
+      }
+    ],
+    "example": "Government policies aim to bridge the disparity between urban and rural education.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p20",
+    "chinese": "实现目标",
+    "expressions": [
+      {
+        "en": "achieve one's goals",
+        "level": "basic"
+      },
+      {
+        "en": "attain one's objectives",
+        "level": "intermediate"
+      },
+      {
+        "en": "bring one's aspirations to fruition",
+        "level": "advanced"
+      }
+    ],
+    "example": "Perseverance is essential to attain one's objectives in any field.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 1
+  },
+  {
+    "id": "p21",
+    "chinese": "发挥着积极作用",
+    "expressions": [
+      {
+        "en": "play a positive role in",
+        "level": "basic"
+      },
+      {
+        "en": "contribute constructively to",
+        "level": "intermediate"
+      },
+      {
+        "en": "serve as a beneficial force in shaping",
+        "level": "advanced"
+      }
+    ],
+    "example": "Volunteer work contributes constructively to community development.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p22",
+    "chinese": "带来负面影响",
+    "expressions": [
+      {
+        "en": "bring negative effects",
+        "level": "basic"
+      },
+      {
+        "en": "exert an adverse impact on",
+        "level": "intermediate"
+      },
+      {
+        "en": "inflict considerable harm upon",
+        "level": "advanced"
+      }
+    ],
+    "example": "Excessive screen time exerts an adverse impact on children's eyesight.",
+    "category": "writing",
+    "theme": "technology",
+    "difficulty": 2
+  },
+  {
+    "id": "p23",
+    "chinese": "促进交流",
+    "expressions": [
+      {
+        "en": "promote communication",
+        "level": "basic"
+      },
+      {
+        "en": "facilitate meaningful dialogue",
+        "level": "intermediate"
+      },
+      {
+        "en": "bridge communicative divides between",
+        "level": "advanced"
+      }
+    ],
+    "example": "Social media facilitates meaningful dialogue across geographical boundaries.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p24",
+    "chinese": "导致问题",
+    "expressions": [
+      {
+        "en": "cause problems",
+        "level": "basic"
+      },
+      {
+        "en": "give rise to a host of issues",
+        "level": "intermediate"
+      },
+      {
+        "en": "precipitate a cascade of complications",
+        "level": "advanced"
+      }
+    ],
+    "example": "Over-reliance on technology can give rise to a host of issues in education.",
+    "category": "writing",
+    "theme": "technology",
+    "difficulty": 2
+  },
+  {
+    "id": "p25",
+    "chinese": "提升能力",
+    "expressions": [
+      {
+        "en": "enhance one's ability",
+        "level": "basic"
+      },
+      {
+        "en": "sharpen one's skills and competence",
+        "level": "intermediate"
+      },
+      {
+        "en": "hone one's capacity to excel in",
+        "level": "advanced"
+      }
+    ],
+    "example": "Internships help students sharpen their skills and competence in real-world settings.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p26",
+    "chinese": "提供机会",
+    "expressions": [
+      {
+        "en": "provide opportunities",
+        "level": "basic"
+      },
+      {
+        "en": "open up new avenues for",
+        "level": "intermediate"
+      },
+      {
+        "en": "unlock a wealth of possibilities for",
+        "level": "advanced"
+      }
+    ],
+    "example": "The internet has opened up new avenues for lifelong learning.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p27",
+    "chinese": "培养能力",
+    "expressions": [
+      {
+        "en": "develop the ability to",
+        "level": "basic"
+      },
+      {
+        "en": "cultivate the capacity for",
+        "level": "intermediate"
+      },
+      {
+        "en": "nurture the aptitude and mindset for",
+        "level": "advanced"
+      }
+    ],
+    "example": "Group projects help students cultivate the capacity for teamwork.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p28",
+    "chinese": "提升生活质量",
+    "expressions": [
+      {
+        "en": "improve the quality of life",
+        "level": "basic"
+      },
+      {
+        "en": "elevate living standards",
+        "level": "intermediate"
+      },
+      {
+        "en": "enhance the overall well-being of individuals",
+        "level": "advanced"
+      }
+    ],
+    "example": "Smart city technology can elevate living standards in urban areas.",
+    "category": "writing",
+    "theme": "technology",
+    "difficulty": 2
+  },
+  {
+    "id": "p29",
+    "chinese": "造成严重后果",
+    "expressions": [
+      {
+        "en": "cause serious consequences",
+        "level": "basic"
+      },
+      {
+        "en": "lead to severe repercussions",
+        "level": "intermediate"
+      },
+      {
+        "en": "unleash a chain of devastating outcomes",
+        "level": "advanced"
+      }
+    ],
+    "example": "Ignoring climate change will lead to severe repercussions for future generations.",
+    "category": "writing",
+    "theme": "environment",
+    "difficulty": 2
+  },
+  {
+    "id": "p30",
+    "chinese": "引起全球关注",
+    "expressions": [
+      {
+        "en": "attract global attention",
+        "level": "basic"
+      },
+      {
+        "en": "command international focus",
+        "level": "intermediate"
+      },
+      {
+        "en": "galvanize worldwide awareness of",
+        "level": "advanced"
+      }
+    ],
+    "example": "Climate change has galvanized worldwide awareness of environmental protection.",
+    "category": "writing",
+    "theme": "environment",
+    "difficulty": 2
+  },
+  {
+    "id": "p31",
+    "chinese": "起到关键作用",
+    "expressions": [
+      {
+        "en": "play a key role in",
+        "level": "basic"
+      },
+      {
+        "en": "serve as a linchpin in",
+        "level": "intermediate"
+      },
+      {
+        "en": "function as the cornerstone of",
+        "level": "advanced"
+      }
+    ],
+    "example": "Innovation serves as a linchpin in driving sustainable economic growth.",
+    "category": "writing",
+    "theme": "technology",
+    "difficulty": 2
+  },
+  {
+    "id": "p32",
+    "chinese": "具有重要意义",
+    "expressions": [
+      {
+        "en": "be of great significance",
+        "level": "basic"
+      },
+      {
+        "en": "carry profound implications for",
+        "level": "intermediate"
+      },
+      {
+        "en": "constitute a watershed development in",
+        "level": "advanced"
+      }
+    ],
+    "example": "This discovery carries profound implications for medical research.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p33",
+    "chinese": "带来机遇与挑战",
+    "expressions": [
+      {
+        "en": "bring both opportunities and challenges",
+        "level": "basic"
+      },
+      {
+        "en": "present a double-edged sword of prospects and risks",
+        "level": "intermediate"
+      },
+      {
+        "en": "usher in a complex mix of promise and peril",
+        "level": "advanced"
+      }
+    ],
+    "example": "AI presents a double-edged sword of prospects and risks for the job market.",
+    "category": "writing",
+    "theme": "technology",
+    "difficulty": 3
+  },
+  {
+    "id": "p34",
+    "chinese": "丰富生活经验",
+    "expressions": [
+      {
+        "en": "enrich life experience",
+        "level": "basic"
+      },
+      {
+        "en": "add depth and richness to one's life",
+        "level": "intermediate"
+      },
+      {
+        "en": "imbue daily existence with varied and meaningful encounters",
+        "level": "advanced"
+      }
+    ],
+    "example": "Travel adds depth and richness to one's life beyond what books can offer.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p35",
+    "chinese": "激发兴趣",
+    "expressions": [
+      {
+        "en": "spark interest in",
+        "level": "basic"
+      },
+      {
+        "en": "ignite a passion for",
+        "level": "intermediate"
+      },
+      {
+        "en": "kindle an enduring enthusiasm for",
+        "level": "advanced"
+      }
+    ],
+    "example": "Great teachers ignite a passion for learning rather than merely transmitting facts.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p36",
+    "chinese": "合理利用资源",
+    "expressions": [
+      {
+        "en": "use resources rationally",
+        "level": "basic"
+      },
+      {
+        "en": "allocate resources in a sustainable manner",
+        "level": "intermediate"
+      },
+      {
+        "en": "optimize the utilization of finite assets",
+        "level": "advanced"
+      }
+    ],
+    "example": "We must allocate resources in a sustainable manner to protect the planet.",
+    "category": "writing",
+    "theme": "environment",
+    "difficulty": 2
+  },
+  {
+    "id": "p37",
+    "chinese": "加强合作",
+    "expressions": [
+      {
+        "en": "strengthen cooperation",
+        "level": "basic"
+      },
+      {
+        "en": "forge stronger collaborative ties",
+        "level": "intermediate"
+      },
+      {
+        "en": "cement a robust partnership across sectors",
+        "level": "advanced"
+      }
+    ],
+    "example": "Countries must forge stronger collaborative ties to tackle global challenges.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p38",
+    "chinese": "推动进步",
+    "expressions": [
+      {
+        "en": "drive progress",
+        "level": "basic"
+      },
+      {
+        "en": "propel advancement forward",
+        "level": "intermediate"
+      },
+      {
+        "en": "serve as an engine of societal transformation",
+        "level": "advanced"
+      }
+    ],
+    "example": "Scientific research serves as an engine of societal transformation.",
+    "category": "writing",
+    "theme": "technology",
+    "difficulty": 2
+  },
+  {
+    "id": "p39",
+    "chinese": "传承文化",
+    "expressions": [
+      {
+        "en": "preserve cultural heritage",
+        "level": "basic"
+      },
+      {
+        "en": "pass down traditions to future generations",
+        "level": "intermediate"
+      },
+      {
+        "en": "ensure the continuity of cultural legacy",
+        "level": "advanced"
+      }
+    ],
+    "example": "It is our collective duty to pass down traditions to future generations.",
+    "category": "writing",
+    "theme": "culture",
+    "difficulty": 2
+  },
+  {
+    "id": "p40",
+    "chinese": "跟上技术发展",
+    "expressions": [
+      {
+        "en": "keep up with technological advances",
+        "level": "basic"
+      },
+      {
+        "en": "stay current with the rapid pace of innovation",
+        "level": "intermediate"
+      },
+      {
+        "en": "remain at the cutting edge of the technological frontier",
+        "level": "advanced"
+      }
+    ],
+    "example": "Professionals must stay current with the rapid pace of innovation.",
+    "category": "writing",
+    "theme": "technology",
+    "difficulty": 2
+  },
+  {
+    "id": "p41",
+    "chinese": "改变生活方式",
+    "expressions": [
+      {
+        "en": "change the way people live",
+        "level": "basic"
+      },
+      {
+        "en": "transform daily patterns of life",
+        "level": "intermediate"
+      },
+      {
+        "en": "fundamentally reshape the rhythms of everyday existence",
+        "level": "advanced"
+      }
+    ],
+    "example": "Smartphones have fundamentally reshaped the rhythms of everyday existence.",
+    "category": "writing",
+    "theme": "technology",
+    "difficulty": 2
+  },
+  {
+    "id": "p42",
+    "chinese": "提高公众意识",
+    "expressions": [
+      {
+        "en": "raise public awareness",
+        "level": "basic"
+      },
+      {
+        "en": "heighten public consciousness of",
+        "level": "intermediate"
+      },
+      {
+        "en": "cultivate a pervasive sense of civic mindfulness",
+        "level": "advanced"
+      }
+    ],
+    "example": "Media campaigns heighten public consciousness of environmental issues.",
+    "category": "writing",
+    "theme": "environment",
+    "difficulty": 2
+  },
+  {
+    "id": "p43",
+    "chinese": "养成好习惯",
+    "expressions": [
+      {
+        "en": "develop good habits",
+        "level": "basic"
+      },
+      {
+        "en": "cultivate positive behavioral routines",
+        "level": "intermediate"
+      },
+      {
+        "en": "ingrain beneficial practices into daily life",
+        "level": "advanced"
+      }
+    ],
+    "example": "Parents should help children cultivate positive behavioral routines early on.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p44",
+    "chinese": "改善人际关系",
+    "expressions": [
+      {
+        "en": "improve interpersonal relationships",
+        "level": "basic"
+      },
+      {
+        "en": "strengthen social bonds",
+        "level": "intermediate"
+      },
+      {
+        "en": "foster deeper and more meaningful connections",
+        "level": "advanced"
+      }
+    ],
+    "example": "Team activities help strengthen social bonds among colleagues.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p45",
+    "chinese": "克服困难",
+    "expressions": [
+      {
+        "en": "overcome difficulties",
+        "level": "basic"
+      },
+      {
+        "en": "surmount formidable challenges",
+        "level": "intermediate"
+      },
+      {
+        "en": "rise above seemingly insurmountable obstacles",
+        "level": "advanced"
+      }
+    ],
+    "example": "Through perseverance, they managed to surmount formidable challenges.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p46",
+    "chinese": "保持积极态度",
+    "expressions": [
+      {
+        "en": "maintain a positive attitude",
+        "level": "basic"
+      },
+      {
+        "en": "sustain an optimistic outlook",
+        "level": "intermediate"
+      },
+      {
+        "en": "preserve an unwavering sense of hope",
+        "level": "advanced"
+      }
+    ],
+    "example": "The ability to sustain an optimistic outlook is essential for mental well-being.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p47",
+    "chinese": "增加就业压力",
+    "expressions": [
+      {
+        "en": "increase employment pressure",
+        "level": "basic"
+      },
+      {
+        "en": "intensify job market competition",
+        "level": "intermediate"
+      },
+      {
+        "en": "fuel an increasingly cutthroat scramble for positions",
+        "level": "advanced"
+      }
+    ],
+    "example": "The economic downturn has intensified job market competition for graduates.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p48",
+    "chinese": "平衡工作与生活",
+    "expressions": [
+      {
+        "en": "balance work and life",
+        "level": "basic"
+      },
+      {
+        "en": "strike a healthy work-life equilibrium",
+        "level": "intermediate"
+      },
+      {
+        "en": "maintain a sustainable integration of professional and personal spheres",
+        "level": "advanced"
+      }
+    ],
+    "example": "Remote work has made it harder to strike a healthy work-life equilibrium.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p49",
+    "chinese": "利用网络资源",
+    "expressions": [
+      {
+        "en": "use online resources",
+        "level": "basic"
+      },
+      {
+        "en": "tap into digital repositories of knowledge",
+        "level": "intermediate"
+      },
+      {
+        "en": "harness the vast informational ecosystem online",
+        "level": "advanced"
+      }
+    ],
+    "example": "Students can tap into digital repositories of knowledge beyond the classroom.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p50",
+    "chinese": "保护传统文化",
+    "expressions": [
+      {
+        "en": "protect traditional culture",
+        "level": "basic"
+      },
+      {
+        "en": "safeguard the integrity of cultural heritage",
+        "level": "intermediate"
+      },
+      {
+        "en": "shield time-honored traditions from erosion",
+        "level": "advanced"
+      }
+    ],
+    "example": "We must safeguard the integrity of cultural heritage amid globalization.",
+    "category": "writing",
+    "theme": "culture",
+    "difficulty": 2
+  },
+  {
+    "id": "p51",
+    "chinese": "促进身心健康",
+    "expressions": [
+      {
+        "en": "promote physical and mental health",
+        "level": "basic"
+      },
+      {
+        "en": "enhance both physical and psychological well-being",
+        "level": "intermediate"
+      },
+      {
+        "en": "foster holistic wellness of body and mind",
+        "level": "advanced"
+      }
+    ],
+    "example": "Regular outdoor activities enhance both physical and psychological well-being.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p52",
+    "chinese": "沉迷网络",
+    "expressions": [
+      {
+        "en": "be addicted to the internet",
+        "level": "basic"
+      },
+      {
+        "en": "develop an unhealthy dependence on digital devices",
+        "level": "intermediate"
+      },
+      {
+        "en": "fall prey to compulsive online behavior",
+        "level": "advanced"
+      }
+    ],
+    "example": "A growing number of teenagers have developed an unhealthy dependence on digital devices.",
+    "category": "writing",
+    "theme": "technology",
+    "difficulty": 2
+  },
+  {
+    "id": "p53",
+    "chinese": "获取知识",
+    "expressions": [
+      {
+        "en": "acquire knowledge",
+        "level": "basic"
+      },
+      {
+        "en": "accumulate a solid body of expertise",
+        "level": "intermediate"
+      },
+      {
+        "en": "assimilate a comprehensive understanding of",
+        "level": "advanced"
+      }
+    ],
+    "example": "The internet enables anyone to accumulate a solid body of expertise at low cost.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 1
+  },
+  {
+    "id": "p54",
+    "chinese": "走出舒适区",
+    "expressions": [
+      {
+        "en": "step out of one's comfort zone",
+        "level": "basic"
+      },
+      {
+        "en": "venture beyond the bounds of familiarity",
+        "level": "intermediate"
+      },
+      {
+        "en": "embrace the discomfort of uncharted territory",
+        "level": "advanced"
+      }
+    ],
+    "example": "To grow professionally, one must venture beyond the bounds of familiarity.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p55",
+    "chinese": "浪费资源",
+    "expressions": [
+      {
+        "en": "waste resources",
+        "level": "basic"
+      },
+      {
+        "en": "squander valuable assets",
+        "level": "intermediate"
+      },
+      {
+        "en": "deplete finite resources at an unsustainable rate",
+        "level": "advanced"
+      }
+    ],
+    "example": "Consumerism encourages people to squander valuable assets thoughtlessly.",
+    "category": "writing",
+    "theme": "environment",
+    "difficulty": 2
+  },
+  {
+    "id": "p56",
+    "chinese": "促进创新",
+    "expressions": [
+      {
+        "en": "promote innovation",
+        "level": "basic"
+      },
+      {
+        "en": "foster a culture of creativity and invention",
+        "level": "intermediate"
+      },
+      {
+        "en": "catalyze groundbreaking advances across disciplines",
+        "level": "advanced"
+      }
+    ],
+    "example": "Open-source collaboration fosters a culture of creativity and invention.",
+    "category": "writing",
+    "theme": "technology",
+    "difficulty": 2
+  },
+  {
+    "id": "p57",
+    "chinese": "承担社会责任",
+    "expressions": [
+      {
+        "en": "shoulder social responsibility",
+        "level": "basic"
+      },
+      {
+        "en": "assume accountability to the community",
+        "level": "intermediate"
+      },
+      {
+        "en": "bear the moral obligation toward the broader society",
+        "level": "advanced"
+      }
+    ],
+    "example": "Corporations must assume accountability to the community beyond profit-seeking.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p58",
+    "chinese": "加强体育锻炼",
+    "expressions": [
+      {
+        "en": "do more physical exercise",
+        "level": "basic"
+      },
+      {
+        "en": "engage in regular physical activity",
+        "level": "intermediate"
+      },
+      {
+        "en": "incorporate consistent physical training into daily routines",
+        "level": "advanced"
+      }
+    ],
+    "example": "College students should engage in regular physical activity to stay healthy.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 1
+  },
+  {
+    "id": "p59",
+    "chinese": "打破传统思维",
+    "expressions": [
+      {
+        "en": "break traditional thinking",
+        "level": "basic"
+      },
+      {
+        "en": "shatter entrenched mindsets",
+        "level": "intermediate"
+      },
+      {
+        "en": "dismantle deeply rooted cognitive biases",
+        "level": "advanced"
+      }
+    ],
+    "example": "Innovation requires us to shatter entrenched mindsets about what is possible.",
+    "category": "writing",
+    "theme": "technology",
+    "difficulty": 2
+  },
+  {
+    "id": "p60",
+    "chinese": "运用新技术",
+    "expressions": [
+      {
+        "en": "apply new technologies",
+        "level": "basic"
+      },
+      {
+        "en": "leverage cutting-edge tools and techniques",
+        "level": "intermediate"
+      },
+      {
+        "en": "deploy state-of-the-art solutions to",
+        "level": "advanced"
+      }
+    ],
+    "example": "Farmers are leveraging cutting-edge tools and techniques to increase crop yields.",
+    "category": "writing",
+    "theme": "technology",
+    "difficulty": 2
+  },
+  {
+    "id": "p61",
+    "chinese": "有效沟通",
+    "expressions": [
+      {
+        "en": "communicate effectively",
+        "level": "basic"
+      },
+      {
+        "en": "convey ideas with clarity and precision",
+        "level": "intermediate"
+      },
+      {
+        "en": "articulate complex thoughts in an accessible manner",
+        "level": "advanced"
+      }
+    ],
+    "example": "The ability to articulate complex thoughts in an accessible manner is invaluable.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p62",
+    "chinese": "缺乏实践经验",
+    "expressions": [
+      {
+        "en": "lack practical experience",
+        "level": "basic"
+      },
+      {
+        "en": "suffer from a shortage of real-world exposure",
+        "level": "intermediate"
+      },
+      {
+        "en": "be hampered by a deficit of hands-on engagement",
+        "level": "advanced"
+      }
+    ],
+    "example": "Many graduates are hampered by a deficit of hands-on engagement.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p63",
+    "chinese": "学以致用",
+    "expressions": [
+      {
+        "en": "apply what one learns",
+        "level": "basic"
+      },
+      {
+        "en": "translate theoretical knowledge into practice",
+        "level": "intermediate"
+      },
+      {
+        "en": "bridge the gap between academic learning and real-world application",
+        "level": "advanced"
+      }
+    ],
+    "example": "Education should help students bridge the gap between academic learning and real-world application.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p64",
+    "chinese": "追求高质量发展",
+    "expressions": [
+      {
+        "en": "pursue high-quality development",
+        "level": "basic"
+      },
+      {
+        "en": "strive for sustainable and qualitative growth",
+        "level": "intermediate"
+      },
+      {
+        "en": "prioritize excellence-driven advancement over mere expansion",
+        "level": "advanced"
+      }
+    ],
+    "example": "China is striving for sustainable and qualitative growth across all sectors.",
+    "category": "translation",
+    "theme": "society",
+    "difficulty": 3
+  },
+  {
+    "id": "p65",
+    "chinese": "激发创造力",
+    "expressions": [
+      {
+        "en": "stimulate creativity",
+        "level": "basic"
+      },
+      {
+        "en": "unleash creative potential",
+        "level": "intermediate"
+      },
+      {
+        "en": "ignite the spark of original thinking",
+        "level": "advanced"
+      }
+    ],
+    "example": "A supportive environment can unleash the creative potential of every student.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p66",
+    "chinese": "通过努力实现",
+    "expressions": [
+      {
+        "en": "achieve through hard work",
+        "level": "basic"
+      },
+      {
+        "en": "attain through sustained effort",
+        "level": "intermediate"
+      },
+      {
+        "en": "bring about through relentless dedication",
+        "level": "advanced"
+      }
+    ],
+    "example": "Success is attained through sustained effort rather than innate talent alone.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 1
+  },
+  {
+    "id": "p67",
+    "chinese": "破坏生态环境",
+    "expressions": [
+      {
+        "en": "damage the ecological environment",
+        "level": "basic"
+      },
+      {
+        "en": "wreak havoc on delicate ecosystems",
+        "level": "intermediate"
+      },
+      {
+        "en": "inflict irreversible damage upon biodiversity",
+        "level": "advanced"
+      }
+    ],
+    "example": "Industrial pollution continues to wreak havoc on delicate ecosystems worldwide.",
+    "category": "writing",
+    "theme": "environment",
+    "difficulty": 2
+  },
+  {
+    "id": "p68",
+    "chinese": "注重心理健康",
+    "expressions": [
+      {
+        "en": "pay attention to mental health",
+        "level": "basic"
+      },
+      {
+        "en": "prioritize psychological well-being",
+        "level": "intermediate"
+      },
+      {
+        "en": "place emotional health at the forefront of public discourse",
+        "level": "advanced"
+      }
+    ],
+    "example": "Modern society must prioritize psychological well-being alongside physical health.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p69",
+    "chinese": "培养独立思考",
+    "expressions": [
+      {
+        "en": "develop independent thinking",
+        "level": "basic"
+      },
+      {
+        "en": "nurture the capacity for critical analysis",
+        "level": "intermediate"
+      },
+      {
+        "en": "foster intellectual autonomy and reasoned judgment",
+        "level": "advanced"
+      }
+    ],
+    "example": "Education should nurture the capacity for critical analysis, not rote memorization.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p70",
+    "chinese": "建立正确目标",
+    "expressions": [
+      {
+        "en": "set the right goals",
+        "level": "basic"
+      },
+      {
+        "en": "establish clear and meaningful objectives",
+        "level": "intermediate"
+      },
+      {
+        "en": "chart a purposeful direction grounded in sound values",
+        "level": "advanced"
+      }
+    ],
+    "example": "Young people should establish clear and meaningful objectives early in life.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p71",
+    "chinese": "合理分配时间",
+    "expressions": [
+      {
+        "en": "allocate time reasonably",
+        "level": "basic"
+      },
+      {
+        "en": "manage one's schedule judiciously",
+        "level": "intermediate"
+      },
+      {
+        "en": "optimize the distribution of one's temporal resources",
+        "level": "advanced"
+      }
+    ],
+    "example": "College students must learn to manage their schedule judiciously.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p72",
+    "chinese": "提高安全意识",
+    "expressions": [
+      {
+        "en": "raise safety awareness",
+        "level": "basic"
+      },
+      {
+        "en": "heighten vigilance regarding personal security",
+        "level": "intermediate"
+      },
+      {
+        "en": "cultivate a pervasive consciousness of potential risks",
+        "level": "advanced"
+      }
+    ],
+    "example": "Cybersecurity training heightens vigilance regarding personal security online.",
+    "category": "writing",
+    "theme": "technology",
+    "difficulty": 2
+  },
+  {
+    "id": "p73",
+    "chinese": "增强自信",
+    "expressions": [
+      {
+        "en": "boost self-confidence",
+        "level": "basic"
+      },
+      {
+        "en": "fortify one's sense of self-assurance",
+        "level": "intermediate"
+      },
+      {
+        "en": "cultivate an unshakable belief in one's capabilities",
+        "level": "advanced"
+      }
+    ],
+    "example": "Public speaking courses help students fortify their sense of self-assurance.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p74",
+    "chinese": "造成心理问题",
+    "expressions": [
+      {
+        "en": "cause psychological problems",
+        "level": "basic"
+      },
+      {
+        "en": "trigger mental health issues",
+        "level": "intermediate"
+      },
+      {
+        "en": "precipitate a range of emotional and psychiatric disturbances",
+        "level": "advanced"
+      }
+    ],
+    "example": "Academic pressure can trigger mental health issues among high school students.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p75",
+    "chinese": "抓住机遇",
+    "expressions": [
+      {
+        "en": "seize opportunities",
+        "level": "basic"
+      },
+      {
+        "en": "capitalize on favorable circumstances",
+        "level": "intermediate"
+      },
+      {
+        "en": "pounce on fleeting windows of opportunity",
+        "level": "advanced"
+      }
+    ],
+    "example": "Entrepreneurs who capitalize on favorable circumstances often thrive.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p76",
+    "chinese": "坚持以人为本",
+    "expressions": [
+      {
+        "en": "adhere to a people-centered approach",
+        "level": "basic"
+      },
+      {
+        "en": "place human welfare at the core of decision-making",
+        "level": "intermediate"
+      },
+      {
+        "en": "anchor all policies in the fundamental interests of the people",
+        "level": "advanced"
+      }
+    ],
+    "example": "Urban planning should place human welfare at the core of decision-making.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 3
+  },
+  {
+    "id": "p77",
+    "chinese": "促进公平",
+    "expressions": [
+      {
+        "en": "promote fairness",
+        "level": "basic"
+      },
+      {
+        "en": "ensure equal opportunities for all",
+        "level": "intermediate"
+      },
+      {
+        "en": "uphold the principle of equitable access across the board",
+        "level": "advanced"
+      }
+    ],
+    "example": "Education reform should ensure equal opportunities for all students.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p78",
+    "chinese": "防治污染",
+    "expressions": [
+      {
+        "en": "prevent and control pollution",
+        "level": "basic"
+      },
+      {
+        "en": "curb environmental contamination",
+        "level": "intermediate"
+      },
+      {
+        "en": "stem the tide of ecological degradation",
+        "level": "advanced"
+      }
+    ],
+    "example": "Stricter regulations are needed to curb environmental contamination.",
+    "category": "writing",
+    "theme": "environment",
+    "difficulty": 2
+  },
+  {
+    "id": "p79",
+    "chinese": "抵制不良诱惑",
+    "expressions": [
+      {
+        "en": "resist unhealthy temptations",
+        "level": "basic"
+      },
+      {
+        "en": "exercise restraint in the face of harmful allurements",
+        "level": "intermediate"
+      },
+      {
+        "en": "ward off the pervasive pull of destructive impulses",
+        "level": "advanced"
+      }
+    ],
+    "example": "Young people must learn to exercise restraint in the face of harmful allurements.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p80",
+    "chinese": "推动教育改革",
+    "expressions": [
+      {
+        "en": "promote educational reform",
+        "level": "basic"
+      },
+      {
+        "en": "drive systemic changes in education",
+        "level": "intermediate"
+      },
+      {
+        "en": "overhaul the pedagogical paradigm to meet contemporary needs",
+        "level": "advanced"
+      }
+    ],
+    "example": "We must drive systemic changes in education to prepare students for the future.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p81",
+    "chinese": "防止信息泄露",
+    "expressions": [
+      {
+        "en": "prevent information leaks",
+        "level": "basic"
+      },
+      {
+        "en": "safeguard sensitive data from exposure",
+        "level": "intermediate"
+      },
+      {
+        "en": "erect robust defenses against breaches of confidentiality",
+        "level": "advanced"
+      }
+    ],
+    "example": "Companies must safeguard sensitive data from exposure in the digital age.",
+    "category": "writing",
+    "theme": "technology",
+    "difficulty": 2
+  },
+  {
+    "id": "p82",
+    "chinese": "增强团队协作",
+    "expressions": [
+      {
+        "en": "enhance teamwork",
+        "level": "basic"
+      },
+      {
+        "en": "strengthen collaborative dynamics",
+        "level": "intermediate"
+      },
+      {
+        "en": "foster a cohesive and synergistic group environment",
+        "level": "advanced"
+      }
+    ],
+    "example": "Project-based learning strengthens collaborative dynamics among students.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p83",
+    "chinese": "提高服务水平",
+    "expressions": [
+      {
+        "en": "improve service quality",
+        "level": "basic"
+      },
+      {
+        "en": "elevate the standard of service delivery",
+        "level": "intermediate"
+      },
+      {
+        "en": "refine service provision to meet ever-rising expectations",
+        "level": "advanced"
+      }
+    ],
+    "example": "AI chatbots can elevate the standard of service delivery in customer support.",
+    "category": "writing",
+    "theme": "technology",
+    "difficulty": 2
+  },
+  {
+    "id": "p84",
+    "chinese": "保持好奇心",
+    "expressions": [
+      {
+        "en": "stay curious",
+        "level": "basic"
+      },
+      {
+        "en": "maintain a spirit of inquiry",
+        "level": "intermediate"
+      },
+      {
+        "en": "nurture an insatiable thirst for discovery",
+        "level": "advanced"
+      }
+    ],
+    "example": "Great scientists maintain a spirit of inquiry throughout their careers.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p85",
+    "chinese": "消除偏见",
+    "expressions": [
+      {
+        "en": "eliminate prejudice",
+        "level": "basic"
+      },
+      {
+        "en": "dismantle discriminatory attitudes",
+        "level": "intermediate"
+      },
+      {
+        "en": "uproot systemic biases that perpetuate inequality",
+        "level": "advanced"
+      }
+    ],
+    "example": "Education helps dismantle discriminatory attitudes from an early age.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p86",
+    "chinese": "共享信息资源",
+    "expressions": [
+      {
+        "en": "share information resources",
+        "level": "basic"
+      },
+      {
+        "en": "facilitate the open exchange of knowledge",
+        "level": "intermediate"
+      },
+      {
+        "en": "democratize access to the global repository of information",
+        "level": "advanced"
+      }
+    ],
+    "example": "Open-access journals facilitate the open exchange of knowledge across borders.",
+    "category": "writing",
+    "theme": "technology",
+    "difficulty": 2
+  },
+  {
+    "id": "p87",
+    "chinese": "培养耐心",
+    "expressions": [
+      {
+        "en": "develop patience",
+        "level": "basic"
+      },
+      {
+        "en": "cultivate the virtue of forbearance",
+        "level": "intermediate"
+      },
+      {
+        "en": "nurture the capacity for sustained composure under duress",
+        "level": "advanced"
+      }
+    ],
+    "example": "Learning a musical instrument cultivates the virtue of forbearance in children.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p88",
+    "chinese": "加强网络监管",
+    "expressions": [
+      {
+        "en": "strengthen internet regulation",
+        "level": "basic"
+      },
+      {
+        "en": "tighten oversight of online platforms",
+        "level": "intermediate"
+      },
+      {
+        "en": "implement robust governance frameworks for cyberspace",
+        "level": "advanced"
+      }
+    ],
+    "example": "Governments are tightening oversight of online platforms to protect users.",
+    "category": "translation",
+    "theme": "technology",
+    "difficulty": 2
+  },
+  {
+    "id": "p89",
+    "chinese": "提高道德标准",
+    "expressions": [
+      {
+        "en": "raise moral standards",
+        "level": "basic"
+      },
+      {
+        "en": "elevate ethical benchmarks",
+        "level": "intermediate"
+      },
+      {
+        "en": "uphold the highest principles of integrity and decency",
+        "level": "advanced"
+      }
+    ],
+    "example": "Society must elevate ethical benchmarks in business and public life.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p90",
+    "chinese": "直面挑战",
+    "expressions": [
+      {
+        "en": "face challenges directly",
+        "level": "basic"
+      },
+      {
+        "en": "confront difficulties head-on",
+        "level": "intermediate"
+      },
+      {
+        "en": "square up to adversity with unwavering resolve",
+        "level": "advanced"
+      }
+    ],
+    "example": "Successful people confront difficulties head-on rather than avoiding them.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p91",
+    "chinese": "发展绿色能源",
+    "expressions": [
+      {
+        "en": "develop green energy",
+        "level": "basic"
+      },
+      {
+        "en": "expand renewable energy capacity",
+        "level": "intermediate"
+      },
+      {
+        "en": "transition toward a clean and sustainable energy matrix",
+        "level": "advanced"
+      }
+    ],
+    "example": "Countries are expanding renewable energy capacity to reduce carbon emissions.",
+    "category": "writing",
+    "theme": "environment",
+    "difficulty": 2
+  },
+  {
+    "id": "p92",
+    "chinese": "依赖人工智能",
+    "expressions": [
+      {
+        "en": "rely on artificial intelligence",
+        "level": "basic"
+      },
+      {
+        "en": "depend heavily on AI-driven systems",
+        "level": "intermediate"
+      },
+      {
+        "en": "become increasingly beholden to algorithmic decision-making",
+        "level": "advanced"
+      }
+    ],
+    "example": "Many industries now depend heavily on AI-driven systems for daily operations.",
+    "category": "writing",
+    "theme": "technology",
+    "difficulty": 2
+  },
+  {
+    "id": "p93",
+    "chinese": "完善法律制度",
+    "expressions": [
+      {
+        "en": "improve the legal system",
+        "level": "basic"
+      },
+      {
+        "en": "refine the regulatory framework",
+        "level": "intermediate"
+      },
+      {
+        "en": "fortify the legislative architecture to close loopholes",
+        "level": "advanced"
+      }
+    ],
+    "example": "Policymakers must refine the regulatory framework to keep pace with innovation.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p94",
+    "chinese": "营造良好氛围",
+    "expressions": [
+      {
+        "en": "create a positive atmosphere",
+        "level": "basic"
+      },
+      {
+        "en": "foster a conducive environment for",
+        "level": "intermediate"
+      },
+      {
+        "en": "cultivate a nurturing ecosystem that encourages",
+        "level": "advanced"
+      }
+    ],
+    "example": "Schools should foster a conducive environment for creative expression.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p95",
+    "chinese": "尊重个体差异",
+    "expressions": [
+      {
+        "en": "respect individual differences",
+        "level": "basic"
+      },
+      {
+        "en": "honor the uniqueness of every person",
+        "level": "intermediate"
+      },
+      {
+        "en": "embrace the rich tapestry of human diversity",
+        "level": "advanced"
+      }
+    ],
+    "example": "Inclusive education honors the uniqueness of every person in the classroom.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p96",
+    "chinese": "培养创新能力",
+    "expressions": [
+      {
+        "en": "cultivate innovation skills",
+        "level": "basic"
+      },
+      {
+        "en": "nurture the capacity for original thinking",
+        "level": "intermediate"
+      },
+      {
+        "en": "foster a mindset oriented toward breakthrough ideas",
+        "level": "advanced"
+      }
+    ],
+    "example": "Schools should nurture the capacity for original thinking from an early age.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p97",
+    "chinese": "应对气候变化",
+    "expressions": [
+      {
+        "en": "tackle climate change",
+        "level": "basic"
+      },
+      {
+        "en": "address the climate crisis",
+        "level": "intermediate"
+      },
+      {
+        "en": "mount a concerted response to the escalating climate emergency",
+        "level": "advanced"
+      }
+    ],
+    "example": "All nations must address the climate crisis with urgent and coordinated action.",
+    "category": "writing",
+    "theme": "environment",
+    "difficulty": 2
+  },
+  {
+    "id": "p98",
+    "chinese": "促进社会和谐",
+    "expressions": [
+      {
+        "en": "promote social harmony",
+        "level": "basic"
+      },
+      {
+        "en": "foster a more cohesive and peaceful society",
+        "level": "intermediate"
+      },
+      {
+        "en": "weave a tightly knit social fabric grounded in mutual respect",
+        "level": "advanced"
+      }
+    ],
+    "example": "Community programs foster a more cohesive and peaceful society.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p99",
+    "chinese": "防止网络诈骗",
+    "expressions": [
+      {
+        "en": "prevent online fraud",
+        "level": "basic"
+      },
+      {
+        "en": "guard against digital scams",
+        "level": "intermediate"
+      },
+      {
+        "en": "shield vulnerable populations from cyber-enabled deception",
+        "level": "advanced"
+      }
+    ],
+    "example": "Public education campaigns help guard against digital scams targeting the elderly.",
+    "category": "translation",
+    "theme": "technology",
+    "difficulty": 2
+  },
+  {
+    "id": "p100",
+    "chinese": "减轻学业负担",
+    "expressions": [
+      {
+        "en": "reduce academic burden",
+        "level": "basic"
+      },
+      {
+        "en": "lighten the scholastic load on students",
+        "level": "intermediate"
+      },
+      {
+        "en": "alleviate the crushing weight of academic expectations",
+        "level": "advanced"
+      }
+    ],
+    "example": "The new policy aims to lighten the scholastic load on students.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p101",
+    "chinese": "适应变化",
+    "expressions": [
+      {
+        "en": "adapt to changes",
+        "level": "basic"
+      },
+      {
+        "en": "adjust to shifting circumstances",
+        "level": "intermediate"
+      },
+      {
+        "en": "remain agile in the face of evolving conditions",
+        "level": "advanced"
+      }
+    ],
+    "example": "Businesses must adjust to shifting circumstances to survive disruption.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p102",
+    "chinese": "注重细节",
+    "expressions": [
+      {
+        "en": "pay attention to detail",
+        "level": "basic"
+      },
+      {
+        "en": "attend to the finer points",
+        "level": "intermediate"
+      },
+      {
+        "en": "exercise meticulous care in every aspect",
+        "level": "advanced"
+      }
+    ],
+    "example": "Scientific research requires attending to the finer points of experimental design.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p103",
+    "chinese": "鼓励创新思维",
+    "expressions": [
+      {
+        "en": "encourage innovative thinking",
+        "level": "basic"
+      },
+      {
+        "en": "cultivate a mindset open to novel approaches",
+        "level": "intermediate"
+      },
+      {
+        "en": "foster an intellectual climate conducive to paradigm-shifting ideas",
+        "level": "advanced"
+      }
+    ],
+    "example": "Tech companies cultivate a mindset open to novel approaches among employees.",
+    "category": "writing",
+    "theme": "technology",
+    "difficulty": 2
+  },
+  {
+    "id": "p104",
+    "chinese": "积累经验",
+    "expressions": [
+      {
+        "en": "gain experience",
+        "level": "basic"
+      },
+      {
+        "en": "build a reservoir of practical wisdom",
+        "level": "intermediate"
+      },
+      {
+        "en": "amass a wealth of experiential insight over time",
+        "level": "advanced"
+      }
+    ],
+    "example": "Internships help students build a reservoir of practical wisdom early on.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p105",
+    "chinese": "克服恐惧",
+    "expressions": [
+      {
+        "en": "overcome fear",
+        "level": "basic"
+      },
+      {
+        "en": "conquer one's apprehensions",
+        "level": "intermediate"
+      },
+      {
+        "en": "transcend the paralyzing grip of self-doubt",
+        "level": "advanced"
+      }
+    ],
+    "example": "Public speaking training helps people conquer their apprehensions.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p106",
+    "chinese": "传播正能量",
+    "expressions": [
+      {
+        "en": "spread positive energy",
+        "level": "basic"
+      },
+      {
+        "en": "radiate optimism and goodwill",
+        "level": "intermediate"
+      },
+      {
+        "en": "serve as a beacon of constructive influence",
+        "level": "advanced"
+      }
+    ],
+    "example": "Social media influencers should radiate optimism and goodwill to their followers.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p107",
+    "chinese": "改善学习方法",
+    "expressions": [
+      {
+        "en": "improve study methods",
+        "level": "basic"
+      },
+      {
+        "en": "refine one's approach to learning",
+        "level": "intermediate"
+      },
+      {
+        "en": "optimize learning strategies for maximum retention",
+        "level": "advanced"
+      }
+    ],
+    "example": "Students should refine their approach to learning for better academic outcomes.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p108",
+    "chinese": "加强自我管理",
+    "expressions": [
+      {
+        "en": "strengthen self-management",
+        "level": "basic"
+      },
+      {
+        "en": "enhance personal discipline and self-regulation",
+        "level": "intermediate"
+      },
+      {
+        "en": "master the art of autonomous self-governance",
+        "level": "advanced"
+      }
+    ],
+    "example": "Remote workers must enhance personal discipline and self-regulation to stay productive.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p109",
+    "chinese": "利用碎片时间",
+    "expressions": [
+      {
+        "en": "make use of fragmented time",
+        "level": "basic"
+      },
+      {
+        "en": "capitalize on spare moments throughout the day",
+        "level": "intermediate"
+      },
+      {
+        "en": "harness the cumulative power of interstitial minutes",
+        "level": "advanced"
+      }
+    ],
+    "example": "Language learners can capitalize on spare moments throughout the day to practice.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p110",
+    "chinese": "善于倾听",
+    "expressions": [
+      {
+        "en": "be a good listener",
+        "level": "basic"
+      },
+      {
+        "en": "listen attentively and empathetically",
+        "level": "intermediate"
+      },
+      {
+        "en": "cultivate the art of deep and receptive listening",
+        "level": "advanced"
+      }
+    ],
+    "example": "Effective leaders listen attentively and empathetically to their team members.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p111",
+    "chinese": "避免过度消费",
+    "expressions": [
+      {
+        "en": "avoid excessive consumption",
+        "level": "basic"
+      },
+      {
+        "en": "curb the tendency to over-consume",
+        "level": "intermediate"
+      },
+      {
+        "en": "resist the relentless pull of consumerist culture",
+        "level": "advanced"
+      }
+    ],
+    "example": "Young people should curb the tendency to over-consume for environmental reasons.",
+    "category": "writing",
+    "theme": "environment",
+    "difficulty": 2
+  },
+  {
+    "id": "p112",
+    "chinese": "推动科技进步",
+    "expressions": [
+      {
+        "en": "drive technological progress",
+        "level": "basic"
+      },
+      {
+        "en": "propel scientific and technological advancement",
+        "level": "intermediate"
+      },
+      {
+        "en": "serve as the engine of techno-scientific transformation",
+        "level": "advanced"
+      }
+    ],
+    "example": "Investment in R&D propels scientific and technological advancement forward.",
+    "category": "writing",
+    "theme": "technology",
+    "difficulty": 2
+  },
+  {
+    "id": "p113",
+    "chinese": "表达自己的观点",
+    "expressions": [
+      {
+        "en": "express one's opinion",
+        "level": "basic"
+      },
+      {
+        "en": "articulate one's perspective clearly",
+        "level": "intermediate"
+      },
+      {
+        "en": "give voice to one's reasoned convictions",
+        "level": "advanced"
+      }
+    ],
+    "example": "Students should learn to articulate their perspective clearly in academic writing.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p114",
+    "chinese": "加强监管",
+    "expressions": [
+      {
+        "en": "strengthen supervision",
+        "level": "basic"
+      },
+      {
+        "en": "tighten regulatory oversight",
+        "level": "intermediate"
+      },
+      {
+        "en": "establish a rigorous monitoring and enforcement regime",
+        "level": "advanced"
+      }
+    ],
+    "example": "Authorities must tighten regulatory oversight of emerging technologies.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p115",
+    "chinese": "提高适应能力",
+    "expressions": [
+      {
+        "en": "improve adaptability",
+        "level": "basic"
+      },
+      {
+        "en": "enhance the capacity to adjust to new conditions",
+        "level": "intermediate"
+      },
+      {
+        "en": "build resilience in the face of constant change",
+        "level": "advanced"
+      }
+    ],
+    "example": "Employees must enhance the capacity to adjust to new conditions in a dynamic market.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p116",
+    "chinese": "重视教育",
+    "expressions": [
+      {
+        "en": "value education",
+        "level": "basic"
+      },
+      {
+        "en": "attach great significance to learning",
+        "level": "intermediate"
+      },
+      {
+        "en": "place education at the pinnacle of national priorities",
+        "level": "advanced"
+      }
+    ],
+    "example": "Societies that attach great significance to learning tend to prosper.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 1
+  },
+  {
+    "id": "p117",
+    "chinese": "传播知识",
+    "expressions": [
+      {
+        "en": "spread knowledge",
+        "level": "basic"
+      },
+      {
+        "en": "disseminate information widely",
+        "level": "intermediate"
+      },
+      {
+        "en": "catalyze the free flow of intellectual capital",
+        "level": "advanced"
+      }
+    ],
+    "example": "The internet disseminates information widely, empowering people everywhere.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p118",
+    "chinese": "缓解交通压力",
+    "expressions": [
+      {
+        "en": "ease traffic congestion",
+        "level": "basic"
+      },
+      {
+        "en": "alleviate pressure on transportation networks",
+        "level": "intermediate"
+      },
+      {
+        "en": "mitigate the strain on urban mobility infrastructure",
+        "level": "advanced"
+      }
+    ],
+    "example": "Smart traffic systems can alleviate pressure on transportation networks.",
+    "category": "translation",
+    "theme": "technology",
+    "difficulty": 2
+  },
+  {
+    "id": "p119",
+    "chinese": "接纳不同文化",
+    "expressions": [
+      {
+        "en": "embrace different cultures",
+        "level": "basic"
+      },
+      {
+        "en": "welcome cultural diversity with open arms",
+        "level": "intermediate"
+      },
+      {
+        "en": "cultivate a cosmopolitan openness to varied traditions",
+        "level": "advanced"
+      }
+    ],
+    "example": "International students learn to welcome cultural diversity with open arms.",
+    "category": "writing",
+    "theme": "culture",
+    "difficulty": 2
+  },
+  {
+    "id": "p120",
+    "chinese": "加强自我防护",
+    "expressions": [
+      {
+        "en": "strengthen self-protection",
+        "level": "basic"
+      },
+      {
+        "en": "enhance personal safety awareness",
+        "level": "intermediate"
+      },
+      {
+        "en": "fortify one's defenses against potential threats",
+        "level": "advanced"
+      }
+    ],
+    "example": "Online users should enhance personal safety awareness against cyber threats.",
+    "category": "writing",
+    "theme": "technology",
+    "difficulty": 2
+  },
+  {
+    "id": "p121",
+    "chinese": "合理规划未来",
+    "expressions": [
+      {
+        "en": "plan the future wisely",
+        "level": "basic"
+      },
+      {
+        "en": "chart a prudent course for the years ahead",
+        "level": "intermediate"
+      },
+      {
+        "en": "strategically map out a vision for long-term fulfillment",
+        "level": "advanced"
+      }
+    ],
+    "example": "College students should chart a prudent course for the years ahead.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p122",
+    "chinese": "保持学习动力",
+    "expressions": [
+      {
+        "en": "maintain motivation to learn",
+        "level": "basic"
+      },
+      {
+        "en": "sustain the drive for continuous self-improvement",
+        "level": "intermediate"
+      },
+      {
+        "en": "keep the flame of intellectual curiosity burning bright",
+        "level": "advanced"
+      }
+    ],
+    "example": "Lifelong learners sustain the drive for continuous self-improvement.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p123",
+    "chinese": "推动绿色出行",
+    "expressions": [
+      {
+        "en": "promote green travel",
+        "level": "basic"
+      },
+      {
+        "en": "encourage eco-friendly transportation",
+        "level": "intermediate"
+      },
+      {
+        "en": "champion low-carbon mobility as the new norm",
+        "level": "advanced"
+      }
+    ],
+    "example": "Cities are encouraging eco-friendly transportation through bike-sharing programs.",
+    "category": "writing",
+    "theme": "environment",
+    "difficulty": 2
+  },
+  {
+    "id": "p124",
+    "chinese": "改善饮食结构",
+    "expressions": [
+      {
+        "en": "improve dietary habits",
+        "level": "basic"
+      },
+      {
+        "en": "optimize one's nutritional intake",
+        "level": "intermediate"
+      },
+      {
+        "en": "cultivate a balanced and health-promoting dietary pattern",
+        "level": "advanced"
+      }
+    ],
+    "example": "College students should optimize their nutritional intake for better health.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p125",
+    "chinese": "深化国际合作",
+    "expressions": [
+      {
+        "en": "deepen international cooperation",
+        "level": "basic"
+      },
+      {
+        "en": "strengthen cross-border collaborative efforts",
+        "level": "intermediate"
+      },
+      {
+        "en": "forge an interconnected web of multilateral partnership",
+        "level": "advanced"
+      }
+    ],
+    "example": "Nations must strengthen cross-border collaborative efforts to tackle pandemics.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p126",
+    "chinese": "养成阅读习惯",
+    "expressions": [
+      {
+        "en": "develop reading habits",
+        "level": "basic"
+      },
+      {
+        "en": "cultivate a consistent practice of reading",
+        "level": "intermediate"
+      },
+      {
+        "en": "ingrain the discipline of regular intellectual nourishment",
+        "level": "advanced"
+      }
+    ],
+    "example": "Parents should help children cultivate a consistent practice of reading.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p127",
+    "chinese": "正视自身不足",
+    "expressions": [
+      {
+        "en": "acknowledge one's weaknesses",
+        "level": "basic"
+      },
+      {
+        "en": "confront one's shortcomings honestly",
+        "level": "intermediate"
+      },
+      {
+        "en": "face up to one's limitations with unflinching candor",
+        "level": "advanced"
+      }
+    ],
+    "example": "Personal growth begins when we confront our shortcomings honestly.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p128",
+    "chinese": "维护网络安全",
+    "expressions": [
+      {
+        "en": "maintain cybersecurity",
+        "level": "basic"
+      },
+      {
+        "en": "safeguard the integrity of digital networks",
+        "level": "intermediate"
+      },
+      {
+        "en": "fortify the cyber ecosystem against malicious intrusion",
+        "level": "advanced"
+      }
+    ],
+    "example": "Governments must safeguard the integrity of digital networks from hackers.",
+    "category": "translation",
+    "theme": "technology",
+    "difficulty": 2
+  },
+  {
+    "id": "p129",
+    "chinese": "增强心理素质",
+    "expressions": [
+      {
+        "en": "strengthen mental resilience",
+        "level": "basic"
+      },
+      {
+        "en": "fortify one's psychological fortitude",
+        "level": "intermediate"
+      },
+      {
+        "en": "cultivate an inner armor of emotional steadiness",
+        "level": "advanced"
+      }
+    ],
+    "example": "Athletes fortify their psychological fortitude through rigorous mental training.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p130",
+    "chinese": "减少浪费",
+    "expressions": [
+      {
+        "en": "reduce waste",
+        "level": "basic"
+      },
+      {
+        "en": "minimize unnecessary consumption",
+        "level": "intermediate"
+      },
+      {
+        "en": "curtail the profligate use of finite resources",
+        "level": "advanced"
+      }
+    ],
+    "example": "We must minimize unnecessary consumption to protect the environment.",
+    "category": "writing",
+    "theme": "environment",
+    "difficulty": 1
+  },
+  {
+    "id": "p131",
+    "chinese": "优化教育模式",
+    "expressions": [
+      {
+        "en": "optimize educational models",
+        "level": "basic"
+      },
+      {
+        "en": "refine pedagogical approaches",
+        "level": "intermediate"
+      },
+      {
+        "en": "reinvent instructional paradigms for the modern era",
+        "level": "advanced"
+      }
+    ],
+    "example": "Schools are refining pedagogical approaches to incorporate digital tools.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p132",
+    "chinese": "改善基础设施",
+    "expressions": [
+      {
+        "en": "improve infrastructure",
+        "level": "basic"
+      },
+      {
+        "en": "upgrade public facilities and systems",
+        "level": "intermediate"
+      },
+      {
+        "en": "modernize the foundational architecture of public services",
+        "level": "advanced"
+      }
+    ],
+    "example": "Rural areas need to upgrade public facilities and systems to attract investment.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p133",
+    "chinese": "接受失败",
+    "expressions": [
+      {
+        "en": "accept failure",
+        "level": "basic"
+      },
+      {
+        "en": "embrace setbacks as learning opportunities",
+        "level": "intermediate"
+      },
+      {
+        "en": "reframe defeat as a stepping stone on the path to mastery",
+        "level": "advanced"
+      }
+    ],
+    "example": "Resilient people embrace setbacks as learning opportunities.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p134",
+    "chinese": "培养学生的综合能力",
+    "expressions": [
+      {
+        "en": "develop students' overall abilities",
+        "level": "basic"
+      },
+      {
+        "en": "cultivate well-rounded competencies in learners",
+        "level": "intermediate"
+      },
+      {
+        "en": "nurture a holistic suite of skills across cognitive and social domains",
+        "level": "advanced"
+      }
+    ],
+    "example": "Modern education should cultivate well-rounded competencies in learners.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p135",
+    "chinese": "加强实践教学",
+    "expressions": [
+      {
+        "en": "strengthen practical teaching",
+        "level": "basic"
+      },
+      {
+        "en": "place greater emphasis on hands-on instruction",
+        "level": "intermediate"
+      },
+      {
+        "en": "embed experiential learning at the core of the curriculum",
+        "level": "advanced"
+      }
+    ],
+    "example": "Vocational schools place greater emphasis on hands-on instruction.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p136",
+    "chinese": "共享发展成果",
+    "expressions": [
+      {
+        "en": "share the fruits of development",
+        "level": "basic"
+      },
+      {
+        "en": "ensure the benefits of progress are widely distributed",
+        "level": "intermediate"
+      },
+      {
+        "en": "democratize access to the dividends of societal advancement",
+        "level": "advanced"
+      }
+    ],
+    "example": "Policies should ensure the benefits of progress are widely distributed.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 3
+  },
+  {
+    "id": "p137",
+    "chinese": "提高文明素养",
+    "expressions": [
+      {
+        "en": "improve civic literacy",
+        "level": "basic"
+      },
+      {
+        "en": "elevate the level of public civility",
+        "level": "intermediate"
+      },
+      {
+        "en": "cultivate a refined sense of social decorum and responsibility",
+        "level": "advanced"
+      }
+    ],
+    "example": "Public campaigns help elevate the level of public civility in urban spaces.",
+    "category": "translation",
+    "theme": "society",
+    "difficulty": 3
+  },
+  {
+    "id": "p138",
+    "chinese": "鼓励终身学习",
+    "expressions": [
+      {
+        "en": "encourage lifelong learning",
+        "level": "basic"
+      },
+      {
+        "en": "promote continuous education throughout life",
+        "level": "intermediate"
+      },
+      {
+        "en": "champion the ethos of perpetual intellectual growth",
+        "level": "advanced"
+      }
+    ],
+    "example": "The knowledge economy promotes continuous education throughout life.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p139",
+    "chinese": "发展数字经济",
+    "expressions": [
+      {
+        "en": "develop the digital economy",
+        "level": "basic"
+      },
+      {
+        "en": "grow the tech-driven economic sector",
+        "level": "intermediate"
+      },
+      {
+        "en": "spearhead the transition to a digitally integrated economic model",
+        "level": "advanced"
+      }
+    ],
+    "example": "Countries are growing the tech-driven economic sector to stay competitive.",
+    "category": "writing",
+    "theme": "technology",
+    "difficulty": 2
+  },
+  {
+    "id": "p140",
+    "chinese": "增强文化自信",
+    "expressions": [
+      {
+        "en": "strengthen cultural confidence",
+        "level": "basic"
+      },
+      {
+        "en": "bolster pride in one's cultural identity",
+        "level": "intermediate"
+      },
+      {
+        "en": "cultivate an assured sense of cultural self-worth",
+        "level": "advanced"
+      }
+    ],
+    "example": "Education should bolster pride in one's cultural identity among young people.",
+    "category": "writing",
+    "theme": "culture",
+    "difficulty": 2
+  },
+  {
+    "id": "p141",
+    "chinese": "改善空气质量",
+    "expressions": [
+      {
+        "en": "improve air quality",
+        "level": "basic"
+      },
+      {
+        "en": "reduce atmospheric pollution levels",
+        "level": "intermediate"
+      },
+      {
+        "en": "purify the air we breathe through systemic intervention",
+        "level": "advanced"
+      }
+    ],
+    "example": "Cities are taking measures to reduce atmospheric pollution levels.",
+    "category": "writing",
+    "theme": "environment",
+    "difficulty": 2
+  },
+  {
+    "id": "p142",
+    "chinese": "提高沟通技巧",
+    "expressions": [
+      {
+        "en": "improve communication skills",
+        "level": "basic"
+      },
+      {
+        "en": "refine one's ability to convey ideas",
+        "level": "intermediate"
+      },
+      {
+        "en": "master the nuanced art of interpersonal discourse",
+        "level": "advanced"
+      }
+    ],
+    "example": "Workshops help professionals refine their ability to convey ideas effectively.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p143",
+    "chinese": "承担家庭责任",
+    "expressions": [
+      {
+        "en": "shoulder family responsibilities",
+        "level": "basic"
+      },
+      {
+        "en": "fulfill one's domestic obligations",
+        "level": "intermediate"
+      },
+      {
+        "en": "honor the duties that bind the family unit together",
+        "level": "advanced"
+      }
+    ],
+    "example": "Young adults should learn to fulfill their domestic obligations responsibly.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p144",
+    "chinese": "扩大社交圈",
+    "expressions": [
+      {
+        "en": "expand one's social circle",
+        "level": "basic"
+      },
+      {
+        "en": "broaden one's network of connections",
+        "level": "intermediate"
+      },
+      {
+        "en": "cultivate a diverse and enriching social ecosystem",
+        "level": "advanced"
+      }
+    ],
+    "example": "Joining clubs helps students broaden their network of connections on campus.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p145",
+    "chinese": "发展兴趣爱好",
+    "expressions": [
+      {
+        "en": "develop hobbies and interests",
+        "level": "basic"
+      },
+      {
+        "en": "cultivate personal passions outside of work",
+        "level": "intermediate"
+      },
+      {
+        "en": "nurture avocations that bring depth and joy to life",
+        "level": "advanced"
+      }
+    ],
+    "example": "Everyone should cultivate personal passions outside of work for balance.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 1
+  },
+  {
+    "id": "p146",
+    "chinese": "紧跟时代发展",
+    "expressions": [
+      {
+        "en": "keep up with the times",
+        "level": "basic"
+      },
+      {
+        "en": "stay aligned with contemporary trends",
+        "level": "intermediate"
+      },
+      {
+        "en": "remain in lockstep with the march of progress",
+        "level": "advanced"
+      }
+    ],
+    "example": "Educators must stay aligned with contemporary trends in teaching methodology.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p147",
+    "chinese": "增强环保意识",
+    "expressions": [
+      {
+        "en": "raise environmental awareness",
+        "level": "basic"
+      },
+      {
+        "en": "heighten ecological consciousness",
+        "level": "intermediate"
+      },
+      {
+        "en": "instill a deep-seated ethic of environmental stewardship",
+        "level": "advanced"
+      }
+    ],
+    "example": "Schools play a key role in heightening ecological consciousness among children.",
+    "category": "writing",
+    "theme": "environment",
+    "difficulty": 2
+  },
+  {
+    "id": "p148",
+    "chinese": "减少碳排放",
+    "expressions": [
+      {
+        "en": "reduce carbon emissions",
+        "level": "basic"
+      },
+      {
+        "en": "cut down on greenhouse gas output",
+        "level": "intermediate"
+      },
+      {
+        "en": "slash the carbon footprint to meet climate targets",
+        "level": "advanced"
+      }
+    ],
+    "example": "Industries must cut down on greenhouse gas output to meet climate targets.",
+    "category": "writing",
+    "theme": "environment",
+    "difficulty": 2
+  },
+  {
+    "id": "p149",
+    "chinese": "培养领导力",
+    "expressions": [
+      {
+        "en": "develop leadership skills",
+        "level": "basic"
+      },
+      {
+        "en": "cultivate the capacity to guide and inspire",
+        "level": "intermediate"
+      },
+      {
+        "en": "nurture the qualities of visionary and decisive leadership",
+        "level": "advanced"
+      }
+    ],
+    "example": "Student organizations cultivate the capacity to guide and inspire peers.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p150",
+    "chinese": "促进就业",
+    "expressions": [
+      {
+        "en": "boost employment",
+        "level": "basic"
+      },
+      {
+        "en": "stimulate job creation across sectors",
+        "level": "intermediate"
+      },
+      {
+        "en": "catalyze broad-based employment opportunities",
+        "level": "advanced"
+      }
+    ],
+    "example": "Government programs aim to stimulate job creation across sectors.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p151",
+    "chinese": "保护知识产权",
+    "expressions": [
+      {
+        "en": "protect intellectual property",
+        "level": "basic"
+      },
+      {
+        "en": "safeguard creative and innovative works",
+        "level": "intermediate"
+      },
+      {
+        "en": "uphold the sanctity of intangible creative assets",
+        "level": "advanced"
+      }
+    ],
+    "example": "Strong laws safeguard creative and innovative works from infringement.",
+    "category": "writing",
+    "theme": "technology",
+    "difficulty": 2
+  },
+  {
+    "id": "p152",
+    "chinese": "改善居住环境",
+    "expressions": [
+      {
+        "en": "improve the living environment",
+        "level": "basic"
+      },
+      {
+        "en": "enhance the quality of residential surroundings",
+        "level": "intermediate"
+      },
+      {
+        "en": "elevate the habitability and aesthetic appeal of living spaces",
+        "level": "advanced"
+      }
+    ],
+    "example": "Urban renewal projects enhance the quality of residential surroundings.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p153",
+    "chinese": "弘扬传统美德",
+    "expressions": [
+      {
+        "en": "promote traditional virtues",
+        "level": "basic"
+      },
+      {
+        "en": "champion time-honored moral values",
+        "level": "intermediate"
+      },
+      {
+        "en": "keep alive the ethical wisdom passed down through generations",
+        "level": "advanced"
+      }
+    ],
+    "example": "Society should champion time-honored moral values like honesty and diligence.",
+    "category": "writing",
+    "theme": "culture",
+    "difficulty": 2
+  },
+  {
+    "id": "p154",
+    "chinese": "帮助弱势群体",
+    "expressions": [
+      {
+        "en": "help disadvantaged groups",
+        "level": "basic"
+      },
+      {
+        "en": "extend support to vulnerable populations",
+        "level": "intermediate"
+      },
+      {
+        "en": "provide a safety net for those on the margins of society",
+        "level": "advanced"
+      }
+    ],
+    "example": "Charities extend support to vulnerable populations in times of crisis.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p155",
+    "chinese": "提升审美能力",
+    "expressions": [
+      {
+        "en": "enhance aesthetic appreciation",
+        "level": "basic"
+      },
+      {
+        "en": "cultivate a refined sense of beauty",
+        "level": "intermediate"
+      },
+      {
+        "en": "nurture a discerning eye for artistic and cultural excellence",
+        "level": "advanced"
+      }
+    ],
+    "example": "Art education cultivates a refined sense of beauty in students.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p156",
+    "chinese": "推动产业升级",
+    "expressions": [
+      {
+        "en": "promote industrial upgrading",
+        "level": "basic"
+      },
+      {
+        "en": "drive the transformation of traditional industries",
+        "level": "intermediate"
+      },
+      {
+        "en": "steer the economy toward higher-value-added sectors",
+        "level": "advanced"
+      }
+    ],
+    "example": "AI is driving the transformation of traditional industries across the board.",
+    "category": "writing",
+    "theme": "technology",
+    "difficulty": 2
+  },
+  {
+    "id": "p157",
+    "chinese": "优化资源配置",
+    "expressions": [
+      {
+        "en": "optimize resource allocation",
+        "level": "basic"
+      },
+      {
+        "en": "allocate assets more efficiently",
+        "level": "intermediate"
+      },
+      {
+        "en": "channel resources toward their most productive uses",
+        "level": "advanced"
+      }
+    ],
+    "example": "Market mechanisms allocate assets more efficiently than central planning.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p158",
+    "chinese": "加强职业道德",
+    "expressions": [
+      {
+        "en": "strengthen professional ethics",
+        "level": "basic"
+      },
+      {
+        "en": "uphold the highest standards of conduct",
+        "level": "intermediate"
+      },
+      {
+        "en": "embed integrity into the fabric of professional culture",
+        "level": "advanced"
+      }
+    ],
+    "example": "All industries should uphold the highest standards of conduct.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p159",
+    "chinese": "迎接数字化时代",
+    "expressions": [
+      {
+        "en": "embrace the digital age",
+        "level": "basic"
+      },
+      {
+        "en": "welcome the era of digital transformation",
+        "level": "intermediate"
+      },
+      {
+        "en": "position oneself at the forefront of the digital revolution",
+        "level": "advanced"
+      }
+    ],
+    "example": "Businesses must welcome the era of digital transformation or risk obsolescence.",
+    "category": "writing",
+    "theme": "technology",
+    "difficulty": 2
+  },
+  {
+    "id": "p160",
+    "chinese": "提高自学能力",
+    "expressions": [
+      {
+        "en": "improve self-study ability",
+        "level": "basic"
+      },
+      {
+        "en": "enhance the capacity for independent learning",
+        "level": "intermediate"
+      },
+      {
+        "en": "master the discipline of autonomous intellectual growth",
+        "level": "advanced"
+      }
+    ],
+    "example": "Online courses require students to enhance the capacity for independent learning.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p161",
+    "chinese": "缓解就业矛盾",
+    "expressions": [
+      {
+        "en": "ease employment tensions",
+        "level": "basic"
+      },
+      {
+        "en": "alleviate job market pressures",
+        "level": "intermediate"
+      },
+      {
+        "en": "diffuse the structural friction in the labor market",
+        "level": "advanced"
+      }
+    ],
+    "example": "Vocational training can alleviate job market pressures for young graduates.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p162",
+    "chinese": "保护野生动物",
+    "expressions": [
+      {
+        "en": "protect wildlife",
+        "level": "basic"
+      },
+      {
+        "en": "conserve endangered species and habitats",
+        "level": "intermediate"
+      },
+      {
+        "en": "preserve the planet's biodiversity for posterity",
+        "level": "advanced"
+      }
+    ],
+    "example": "National parks conserve endangered species and habitats from human encroachment.",
+    "category": "writing",
+    "theme": "environment",
+    "difficulty": 2
+  },
+  {
+    "id": "p163",
+    "chinese": "营造学习氛围",
+    "expressions": [
+      {
+        "en": "create a learning atmosphere",
+        "level": "basic"
+      },
+      {
+        "en": "foster a culture of intellectual engagement",
+        "level": "intermediate"
+      },
+      {
+        "en": "cultivate an immersive environment conducive to deep study",
+        "level": "advanced"
+      }
+    ],
+    "example": "Libraries foster a culture of intellectual engagement on university campuses.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p164",
+    "chinese": "平衡经济发展与环保",
+    "expressions": [
+      {
+        "en": "balance economic growth and environmental protection",
+        "level": "basic"
+      },
+      {
+        "en": "strike a sustainable equilibrium between development and conservation",
+        "level": "intermediate"
+      },
+      {
+        "en": "reconcile the competing imperatives of prosperity and planetary health",
+        "level": "advanced"
+      }
+    ],
+    "example": "We must strike a sustainable equilibrium between development and conservation.",
+    "category": "writing",
+    "theme": "environment",
+    "difficulty": 3
+  },
+  {
+    "id": "p165",
+    "chinese": "提升竞争力",
+    "expressions": [
+      {
+        "en": "enhance competitiveness",
+        "level": "basic"
+      },
+      {
+        "en": "sharpen one's edge in the marketplace",
+        "level": "intermediate"
+      },
+      {
+        "en": "fortify one's position in an increasingly contested arena",
+        "level": "advanced"
+      }
+    ],
+    "example": "Continuous learning helps professionals sharpen their edge in the marketplace.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p166",
+    "chinese": "增强社会责任感",
+    "expressions": [
+      {
+        "en": "strengthen social responsibility",
+        "level": "basic"
+      },
+      {
+        "en": "deepen one's sense of civic duty",
+        "level": "intermediate"
+      },
+      {
+        "en": "internalize a profound commitment to the common good",
+        "level": "advanced"
+      }
+    ],
+    "example": "Volunteering deepens one's sense of civic duty among young people.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p167",
+    "chinese": "防止过度劳累",
+    "expressions": [
+      {
+        "en": "prevent overwork",
+        "level": "basic"
+      },
+      {
+        "en": "guard against burnout and exhaustion",
+        "level": "intermediate"
+      },
+      {
+        "en": "maintain sustainable work rhythms that preserve long-term well-being",
+        "level": "advanced"
+      }
+    ],
+    "example": "Companies should guard against burnout and exhaustion among employees.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p168",
+    "chinese": "掌握新技能",
+    "expressions": [
+      {
+        "en": "master new skills",
+        "level": "basic"
+      },
+      {
+        "en": "acquire fresh competencies",
+        "level": "intermediate"
+      },
+      {
+        "en": "add versatile tools to one's professional repertoire",
+        "level": "advanced"
+      }
+    ],
+    "example": "Workers must acquire fresh competencies to remain relevant in the digital age.",
+    "category": "writing",
+    "theme": "technology",
+    "difficulty": 2
+  },
+  {
+    "id": "p169",
+    "chinese": "消除数字鸿沟",
+    "expressions": [
+      {
+        "en": "bridge the digital divide",
+        "level": "basic"
+      },
+      {
+        "en": "close the gap in technological access",
+        "level": "intermediate"
+      },
+      {
+        "en": "ensure equitable digital inclusion across all demographics",
+        "level": "advanced"
+      }
+    ],
+    "example": "Rural broadband initiatives aim to close the gap in technological access.",
+    "category": "writing",
+    "theme": "technology",
+    "difficulty": 2
+  },
+  {
+    "id": "p170",
+    "chinese": "提高抗压能力",
+    "expressions": [
+      {
+        "en": "improve stress tolerance",
+        "level": "basic"
+      },
+      {
+        "en": "build resilience under pressure",
+        "level": "intermediate"
+      },
+      {
+        "en": "develop an unshakeable capacity to withstand adversity",
+        "level": "advanced"
+      }
+    ],
+    "example": "Military training builds resilience under pressure in challenging conditions.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p171",
+    "chinese": "保持谦逊态度",
+    "expressions": [
+      {
+        "en": "maintain a humble attitude",
+        "level": "basic"
+      },
+      {
+        "en": "remain modest despite one's accomplishments",
+        "level": "intermediate"
+      },
+      {
+        "en": "carry oneself with unassuming grace regardless of stature",
+        "level": "advanced"
+      }
+    ],
+    "example": "Truly great leaders remain modest despite their accomplishments.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p172",
+    "chinese": "加强城市建设",
+    "expressions": [
+      {
+        "en": "improve urban construction",
+        "level": "basic"
+      },
+      {
+        "en": "upgrade city infrastructure and planning",
+        "level": "intermediate"
+      },
+      {
+        "en": "reimagine urban spaces for livability and sustainability",
+        "level": "advanced"
+      }
+    ],
+    "example": "Smart city initiatives upgrade city infrastructure and planning comprehensively.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p173",
+    "chinese": "扩大就业渠道",
+    "expressions": [
+      {
+        "en": "expand employment channels",
+        "level": "basic"
+      },
+      {
+        "en": "broaden the pathways to meaningful work",
+        "level": "intermediate"
+      },
+      {
+        "en": "diversify the avenues through which people can earn a livelihood",
+        "level": "advanced"
+      }
+    ],
+    "example": "The gig economy has broadened the pathways to meaningful work for many.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p174",
+    "chinese": "传播科学知识",
+    "expressions": [
+      {
+        "en": "spread scientific knowledge",
+        "level": "basic"
+      },
+      {
+        "en": "disseminate evidence-based understanding",
+        "level": "intermediate"
+      },
+      {
+        "en": "popularize the fruits of scientific inquiry among the masses",
+        "level": "advanced"
+      }
+    ],
+    "example": "Science museums disseminate evidence-based understanding to the public.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p175",
+    "chinese": "改善医疗服务",
+    "expressions": [
+      {
+        "en": "improve medical services",
+        "level": "basic"
+      },
+      {
+        "en": "enhance healthcare delivery and access",
+        "level": "intermediate"
+      },
+      {
+        "en": "elevate the standard and reach of clinical care",
+        "level": "advanced"
+      }
+    ],
+    "example": "Telemedicine enhances healthcare delivery and access in remote areas.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p176",
+    "chinese": "养成环保习惯",
+    "expressions": [
+      {
+        "en": "develop eco-friendly habits",
+        "level": "basic"
+      },
+      {
+        "en": "cultivate environmentally sustainable routines",
+        "level": "intermediate"
+      },
+      {
+        "en": "ingrain planet-conscious behaviors into everyday life",
+        "level": "advanced"
+      }
+    ],
+    "example": "Schools teach children to cultivate environmentally sustainable routines.",
+    "category": "writing",
+    "theme": "environment",
+    "difficulty": 2
+  },
+  {
+    "id": "p177",
+    "chinese": "推动全民健身",
+    "expressions": [
+      {
+        "en": "promote national fitness",
+        "level": "basic"
+      },
+      {
+        "en": "encourage physical activity across the population",
+        "level": "intermediate"
+      },
+      {
+        "en": "champion a culture of health and vitality for all citizens",
+        "level": "advanced"
+      }
+    ],
+    "example": "Public sports facilities encourage physical activity across the population.",
+    "category": "translation",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p178",
+    "chinese": "增强法律意识",
+    "expressions": [
+      {
+        "en": "raise legal awareness",
+        "level": "basic"
+      },
+      {
+        "en": "heighten consciousness of legal rights and obligations",
+        "level": "intermediate"
+      },
+      {
+        "en": "cultivate a society grounded in the rule of law",
+        "level": "advanced"
+      }
+    ],
+    "example": "Civic education heightens consciousness of legal rights and obligations.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p179",
+    "chinese": "探索未知领域",
+    "expressions": [
+      {
+        "en": "explore the unknown",
+        "level": "basic"
+      },
+      {
+        "en": "venture into uncharted intellectual territory",
+        "level": "intermediate"
+      },
+      {
+        "en": "push the boundaries of human knowledge into new frontiers",
+        "level": "advanced"
+      }
+    ],
+    "example": "Scientific research ventures into uncharted intellectual territory constantly.",
+    "category": "writing",
+    "theme": "technology",
+    "difficulty": 2
+  },
+  {
+    "id": "p180",
+    "chinese": "合理使用科技",
+    "expressions": [
+      {
+        "en": "use technology wisely",
+        "level": "basic"
+      },
+      {
+        "en": "harness technology in a balanced and thoughtful way",
+        "level": "intermediate"
+      },
+      {
+        "en": "strike a judicious equilibrium between technological adoption and human values",
+        "level": "advanced"
+      }
+    ],
+    "example": "We must harness technology in a balanced and thoughtful way.",
+    "category": "writing",
+    "theme": "technology",
+    "difficulty": 2
+  },
+  {
+    "id": "p181",
+    "chinese": "发挥各自优势",
+    "expressions": [
+      {
+        "en": "leverage respective strengths",
+        "level": "basic"
+      },
+      {
+        "en": "capitalize on each party's unique advantages",
+        "level": "intermediate"
+      },
+      {
+        "en": "synergize complementary competencies for mutual benefit",
+        "level": "advanced"
+      }
+    ],
+    "example": "In teamwork, members capitalize on each party's unique advantages.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p182",
+    "chinese": "加强防灾意识",
+    "expressions": [
+      {
+        "en": "raise disaster prevention awareness",
+        "level": "basic"
+      },
+      {
+        "en": "heighten preparedness for emergencies",
+        "level": "intermediate"
+      },
+      {
+        "en": "instill a proactive mindset toward risk mitigation",
+        "level": "advanced"
+      }
+    ],
+    "example": "Communities must heighten preparedness for emergencies through regular drills.",
+    "category": "translation",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p183",
+    "chinese": "抵制网络谣言",
+    "expressions": [
+      {
+        "en": "resist online rumors",
+        "level": "basic"
+      },
+      {
+        "en": "combat the spread of digital misinformation",
+        "level": "intermediate"
+      },
+      {
+        "en": "stem the viral proliferation of false narratives online",
+        "level": "advanced"
+      }
+    ],
+    "example": "Citizens must combat the spread of digital misinformation by verifying sources.",
+    "category": "writing",
+    "theme": "technology",
+    "difficulty": 2
+  },
+  {
+    "id": "p184",
+    "chinese": "丰富课余生活",
+    "expressions": [
+      {
+        "en": "enrich extracurricular life",
+        "level": "basic"
+      },
+      {
+        "en": "add vibrancy to life beyond the classroom",
+        "level": "intermediate"
+      },
+      {
+        "en": "infuse after-school hours with diverse and stimulating pursuits",
+        "level": "advanced"
+      }
+    ],
+    "example": "Sports and arts add vibrancy to life beyond the classroom.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p185",
+    "chinese": "正确看待失败",
+    "expressions": [
+      {
+        "en": "view failure correctly",
+        "level": "basic"
+      },
+      {
+        "en": "adopt a constructive perspective on setbacks",
+        "level": "intermediate"
+      },
+      {
+        "en": "reframe adversity as an integral part of the growth journey",
+        "level": "advanced"
+      }
+    ],
+    "example": "We should adopt a constructive perspective on setbacks rather than fear them.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p186",
+    "chinese": "提高写作水平",
+    "expressions": [
+      {
+        "en": "improve writing skills",
+        "level": "basic"
+      },
+      {
+        "en": "refine one's command of written expression",
+        "level": "intermediate"
+      },
+      {
+        "en": "elevate the sophistication and clarity of one's prose",
+        "level": "advanced"
+      }
+    ],
+    "example": "Regular practice refines one's command of written expression over time.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p187",
+    "chinese": "改善交通状况",
+    "expressions": [
+      {
+        "en": "improve traffic conditions",
+        "level": "basic"
+      },
+      {
+        "en": "alleviate roadway congestion",
+        "level": "intermediate"
+      },
+      {
+        "en": "optimize the flow of urban mobility networks",
+        "level": "advanced"
+      }
+    ],
+    "example": "Subway expansion helps alleviate roadway congestion in large cities.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p188",
+    "chinese": "促进跨文化交流",
+    "expressions": [
+      {
+        "en": "promote cross-cultural exchange",
+        "level": "basic"
+      },
+      {
+        "en": "facilitate intercultural dialogue and understanding",
+        "level": "intermediate"
+      },
+      {
+        "en": "weave a tapestry of mutual appreciation across cultural boundaries",
+        "level": "advanced"
+      }
+    ],
+    "example": "Study-abroad programs facilitate intercultural dialogue and understanding.",
+    "category": "writing",
+    "theme": "culture",
+    "difficulty": 2
+  },
+  {
+    "id": "p189",
+    "chinese": "培养时间观念",
+    "expressions": [
+      {
+        "en": "develop a sense of time management",
+        "level": "basic"
+      },
+      {
+        "en": "cultivate punctuality and temporal discipline",
+        "level": "intermediate"
+      },
+      {
+        "en": "internalize the value of every fleeting moment",
+        "level": "advanced"
+      }
+    ],
+    "example": "Professional environments cultivate punctuality and temporal discipline.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p190",
+    "chinese": "弘扬科学精神",
+    "expressions": [
+      {
+        "en": "promote the scientific spirit",
+        "level": "basic"
+      },
+      {
+        "en": "champion the ethos of empirical inquiry",
+        "level": "intermediate"
+      },
+      {
+        "en": "embed the principles of evidence-based reasoning in public culture",
+        "level": "advanced"
+      }
+    ],
+    "example": "Universities champion the ethos of empirical inquiry across all disciplines.",
+    "category": "translation",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p191",
+    "chinese": "坚持终身学习",
+    "expressions": [
+      {
+        "en": "persist in lifelong learning",
+        "level": "basic"
+      },
+      {
+        "en": "commit to continuous intellectual development",
+        "level": "intermediate"
+      },
+      {
+        "en": "dedicate oneself to an unending journey of self-improvement",
+        "level": "advanced"
+      }
+    ],
+    "example": "Professionals commit to continuous intellectual development throughout their careers.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p192",
+    "chinese": "加强食品安全",
+    "expressions": [
+      {
+        "en": "strengthen food safety",
+        "level": "basic"
+      },
+      {
+        "en": "tighten oversight of food production and distribution",
+        "level": "intermediate"
+      },
+      {
+        "en": "implement a rigorous farm-to-table safety assurance system",
+        "level": "advanced"
+      }
+    ],
+    "example": "Regulators must tighten oversight of food production and distribution.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p193",
+    "chinese": "主动寻求帮助",
+    "expressions": [
+      {
+        "en": "actively seek help",
+        "level": "basic"
+      },
+      {
+        "en": "proactively reach out for support",
+        "level": "intermediate"
+      },
+      {
+        "en": "take the initiative to draw upon available resources",
+        "level": "advanced"
+      }
+    ],
+    "example": "Students struggling with mental health should proactively reach out for support.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p194",
+    "chinese": "提高解决问题的能力",
+    "expressions": [
+      {
+        "en": "improve problem-solving skills",
+        "level": "basic"
+      },
+      {
+        "en": "enhance the capacity to resolve complex issues",
+        "level": "intermediate"
+      },
+      {
+        "en": "sharpen the analytical toolkit for tackling multifaceted challenges",
+        "level": "advanced"
+      }
+    ],
+    "example": "Case studies enhance the capacity to resolve complex issues in business.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p195",
+    "chinese": "减少塑料使用",
+    "expressions": [
+      {
+        "en": "reduce plastic use",
+        "level": "basic"
+      },
+      {
+        "en": "curb the consumption of single-use plastics",
+        "level": "intermediate"
+      },
+      {
+        "en": "phase out the reliance on non-biodegradable materials",
+        "level": "advanced"
+      }
+    ],
+    "example": "Supermarkets are curbing the consumption of single-use plastics with reusable bags.",
+    "category": "writing",
+    "theme": "environment",
+    "difficulty": 2
+  },
+  {
+    "id": "p196",
+    "chinese": "维护消费者权益",
+    "expressions": [
+      {
+        "en": "protect consumer rights",
+        "level": "basic"
+      },
+      {
+        "en": "safeguard the interests of buyers",
+        "level": "intermediate"
+      },
+      {
+        "en": "uphold the legal protections afforded to consumers",
+        "level": "advanced"
+      }
+    ],
+    "example": "Strong regulations safeguard the interests of buyers in e-commerce.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p197",
+    "chinese": "营造创新环境",
+    "expressions": [
+      {
+        "en": "create an innovative environment",
+        "level": "basic"
+      },
+      {
+        "en": "foster a climate that rewards creativity",
+        "level": "intermediate"
+      },
+      {
+        "en": "cultivate an ecosystem where groundbreaking ideas can flourish",
+        "level": "advanced"
+      }
+    ],
+    "example": "Startup hubs foster a climate that rewards creativity and risk-taking.",
+    "category": "writing",
+    "theme": "technology",
+    "difficulty": 2
+  },
+  {
+    "id": "p198",
+    "chinese": "增强自我认知",
+    "expressions": [
+      {
+        "en": "enhance self-awareness",
+        "level": "basic"
+      },
+      {
+        "en": "deepen one's understanding of oneself",
+        "level": "intermediate"
+      },
+      {
+        "en": "cultivate a penetrating awareness of one's inner landscape",
+        "level": "advanced"
+      }
+    ],
+    "example": "Journaling helps deepen one's understanding of oneself over time.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p199",
+    "chinese": "提高信息素养",
+    "expressions": [
+      {
+        "en": "improve information literacy",
+        "level": "basic"
+      },
+      {
+        "en": "enhance the ability to navigate digital information",
+        "level": "intermediate"
+      },
+      {
+        "en": "cultivate discerning engagement with the information ecosystem",
+        "level": "advanced"
+      }
+    ],
+    "example": "Modern education must enhance the ability to navigate digital information critically.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p200",
+    "chinese": "引导正确舆论",
+    "expressions": [
+      {
+        "en": "guide public opinion correctly",
+        "level": "basic"
+      },
+      {
+        "en": "steer public discourse in a constructive direction",
+        "level": "intermediate"
+      },
+      {
+        "en": "shape the narrative landscape toward informed and rational debate",
+        "level": "advanced"
+      }
+    ],
+    "example": "Responsible media should steer public discourse in a constructive direction.",
+    "category": "translation",
+    "theme": "society",
+    "difficulty": 3
+  },
+  {
+    "id": "p201",
+    "chinese": "提高教学质量",
+    "expressions": [
+      {
+        "en": "improve teaching quality",
+        "level": "basic"
+      },
+      {
+        "en": "elevate the standard of instruction",
+        "level": "intermediate"
+      },
+      {
+        "en": "refine pedagogical excellence across the board",
+        "level": "advanced"
+      }
+    ],
+    "example": "Schools must elevate the standard of instruction to meet modern demands.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p202",
+    "chinese": "防止信息过载",
+    "expressions": [
+      {
+        "en": "prevent information overload",
+        "level": "basic"
+      },
+      {
+        "en": "guard against the deluge of digital data",
+        "level": "intermediate"
+      },
+      {
+        "en": "shield the mind from the unrelenting torrent of online content",
+        "level": "advanced"
+      }
+    ],
+    "example": "We must guard against the deluge of digital data to maintain focus.",
+    "category": "writing",
+    "theme": "technology",
+    "difficulty": 2
+  },
+  {
+    "id": "p203",
+    "chinese": "营造和谐社区",
+    "expressions": [
+      {
+        "en": "build a harmonious community",
+        "level": "basic"
+      },
+      {
+        "en": "foster a cohesive neighborhood environment",
+        "level": "intermediate"
+      },
+      {
+        "en": "cultivate a tightly bonded residential ecosystem",
+        "level": "advanced"
+      }
+    ],
+    "example": "Community events foster a cohesive neighborhood environment for residents.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p204",
+    "chinese": "加强基础教育",
+    "expressions": [
+      {
+        "en": "strengthen basic education",
+        "level": "basic"
+      },
+      {
+        "en": "bolster the foundations of early learning",
+        "level": "intermediate"
+      },
+      {
+        "en": "fortify the bedrock of the entire educational edifice",
+        "level": "advanced"
+      }
+    ],
+    "example": "Every nation must bolster the foundations of early learning for long-term prosperity.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p205",
+    "chinese": "减轻心理负担",
+    "expressions": [
+      {
+        "en": "reduce psychological burden",
+        "level": "basic"
+      },
+      {
+        "en": "lighten the emotional load",
+        "level": "intermediate"
+      },
+      {
+        "en": "unburden the mind of its accumulated weight",
+        "level": "advanced"
+      }
+    ],
+    "example": "Talking to friends helps lighten the emotional load during difficult times.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p206",
+    "chinese": "推动产业创新",
+    "expressions": [
+      {
+        "en": "promote industrial innovation",
+        "level": "basic"
+      },
+      {
+        "en": "drive creative transformation across industries",
+        "level": "intermediate"
+      },
+      {
+        "en": "catalyze a wave of inventive disruption in traditional sectors",
+        "level": "advanced"
+      }
+    ],
+    "example": "AI is driving creative transformation across industries worldwide.",
+    "category": "writing",
+    "theme": "technology",
+    "difficulty": 2
+  },
+  {
+    "id": "p207",
+    "chinese": "提高管理能力",
+    "expressions": [
+      {
+        "en": "improve management skills",
+        "level": "basic"
+      },
+      {
+        "en": "enhance organizational and leadership capabilities",
+        "level": "intermediate"
+      },
+      {
+        "en": "refine the art of orchestrating people and resources effectively",
+        "level": "advanced"
+      }
+    ],
+    "example": "MBA programs enhance organizational and leadership capabilities in professionals.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p208",
+    "chinese": "坚持环保理念",
+    "expressions": [
+      {
+        "en": "adhere to environmental principles",
+        "level": "basic"
+      },
+      {
+        "en": "uphold the values of ecological sustainability",
+        "level": "intermediate"
+      },
+      {
+        "en": "steadfastly champion the cause of planetary preservation",
+        "level": "advanced"
+      }
+    ],
+    "example": "Green companies uphold the values of ecological sustainability in all operations.",
+    "category": "writing",
+    "theme": "environment",
+    "difficulty": 2
+  },
+  {
+    "id": "p209",
+    "chinese": "增强风险意识",
+    "expressions": [
+      {
+        "en": "raise risk awareness",
+        "level": "basic"
+      },
+      {
+        "en": "heighten sensitivity to potential dangers",
+        "level": "intermediate"
+      },
+      {
+        "en": "cultivate a keen attunement to emerging threats",
+        "level": "advanced"
+      }
+    ],
+    "example": "Investors must heighten sensitivity to potential dangers in volatile markets.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p210",
+    "chinese": "促进城乡融合",
+    "expressions": [
+      {
+        "en": "promote urban-rural integration",
+        "level": "basic"
+      },
+      {
+        "en": "bridge the gap between city and countryside",
+        "level": "intermediate"
+      },
+      {
+        "en": "dissolve the artificial barriers separating urban and rural life",
+        "level": "advanced"
+      }
+    ],
+    "example": "Infrastructure projects bridge the gap between city and countryside development.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p211",
+    "chinese": "挖掘个人潜力",
+    "expressions": [
+      {
+        "en": "tap into one's potential",
+        "level": "basic"
+      },
+      {
+        "en": "unlock one's latent capabilities",
+        "level": "intermediate"
+      },
+      {
+        "en": "excavate the hidden reservoirs of talent within",
+        "level": "advanced"
+      }
+    ],
+    "example": "Good mentors help students unlock their latent capabilities.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p212",
+    "chinese": "建立诚信体系",
+    "expressions": [
+      {
+        "en": "build a credit system",
+        "level": "basic"
+      },
+      {
+        "en": "establish a framework of trust and accountability",
+        "level": "intermediate"
+      },
+      {
+        "en": "construct a robust architecture of social credibility",
+        "level": "advanced"
+      }
+    ],
+    "example": "Society must establish a framework of trust and accountability in business.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p213",
+    "chinese": "弘扬工匠精神",
+    "expressions": [
+      {
+        "en": "promote craftsmanship",
+        "level": "basic"
+      },
+      {
+        "en": "champion the spirit of meticulous dedication",
+        "level": "intermediate"
+      },
+      {
+        "en": "celebrate the ethos of painstaking excellence in one's craft",
+        "level": "advanced"
+      }
+    ],
+    "example": "Germany champions the spirit of meticulous dedication in manufacturing.",
+    "category": "translation",
+    "theme": "culture",
+    "difficulty": 3
+  },
+  {
+    "id": "p214",
+    "chinese": "提升城市形象",
+    "expressions": [
+      {
+        "en": "improve a city's image",
+        "level": "basic"
+      },
+      {
+        "en": "enhance the reputation and appeal of urban centers",
+        "level": "intermediate"
+      },
+      {
+        "en": "polish the cultural and aesthetic facade of the metropolis",
+        "level": "advanced"
+      }
+    ],
+    "example": "Green spaces enhance the reputation and appeal of urban centers globally.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p215",
+    "chinese": "拓宽就业思路",
+    "expressions": [
+      {
+        "en": "broaden career thinking",
+        "level": "basic"
+      },
+      {
+        "en": "expand one's conception of possible career paths",
+        "level": "intermediate"
+      },
+      {
+        "en": "transcend conventional notions of what constitutes a viable profession",
+        "level": "advanced"
+      }
+    ],
+    "example": "Career counseling helps students expand their conception of possible career paths.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p216",
+    "chinese": "减少能源消耗",
+    "expressions": [
+      {
+        "en": "reduce energy consumption",
+        "level": "basic"
+      },
+      {
+        "en": "cut down on power usage",
+        "level": "intermediate"
+      },
+      {
+        "en": "slash energy intensity across all sectors",
+        "level": "advanced"
+      }
+    ],
+    "example": "LED lighting helps cut down on power usage in commercial buildings.",
+    "category": "writing",
+    "theme": "environment",
+    "difficulty": 2
+  },
+  {
+    "id": "p217",
+    "chinese": "提高应急能力",
+    "expressions": [
+      {
+        "en": "improve emergency response capacity",
+        "level": "basic"
+      },
+      {
+        "en": "enhance preparedness for crisis situations",
+        "level": "intermediate"
+      },
+      {
+        "en": "build a nimble and robust emergency management apparatus",
+        "level": "advanced"
+      }
+    ],
+    "example": "Regular drills enhance preparedness for crisis situations in schools.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p218",
+    "chinese": "推动共享经济",
+    "expressions": [
+      {
+        "en": "promote the sharing economy",
+        "level": "basic"
+      },
+      {
+        "en": "advance collaborative consumption models",
+        "level": "intermediate"
+      },
+      {
+        "en": "mainstream the paradigm of access over ownership",
+        "level": "advanced"
+      }
+    ],
+    "example": "Bike-sharing platforms advance collaborative consumption models in cities.",
+    "category": "writing",
+    "theme": "technology",
+    "difficulty": 2
+  },
+  {
+    "id": "p219",
+    "chinese": "关注弱势群体",
+    "expressions": [
+      {
+        "en": "pay attention to disadvantaged groups",
+        "level": "basic"
+      },
+      {
+        "en": "direct care and resources toward vulnerable communities",
+        "level": "intermediate"
+      },
+      {
+        "en": "channel societal concern toward those on the periphery",
+        "level": "advanced"
+      }
+    ],
+    "example": "Social policies should direct care and resources toward vulnerable communities.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p220",
+    "chinese": "掌握学习策略",
+    "expressions": [
+      {
+        "en": "master learning strategies",
+        "level": "basic"
+      },
+      {
+        "en": "acquire effective study techniques",
+        "level": "intermediate"
+      },
+      {
+        "en": "deploy a repertoire of cognitive tools for optimal learning",
+        "level": "advanced"
+      }
+    ],
+    "example": "Top students acquire effective study techniques beyond mere memorization.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p221",
+    "chinese": "应对人口老龄化",
+    "expressions": [
+      {
+        "en": "address population aging",
+        "level": "basic"
+      },
+      {
+        "en": "tackle the challenges of an aging society",
+        "level": "intermediate"
+      },
+      {
+        "en": "confront the demographic shift toward an elderly majority",
+        "level": "advanced"
+      }
+    ],
+    "example": "Many countries are tackling the challenges of an aging society with new policies.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p222",
+    "chinese": "提高公民素质",
+    "expressions": [
+      {
+        "en": "improve civic quality",
+        "level": "basic"
+      },
+      {
+        "en": "elevate the caliber of public behavior",
+        "level": "intermediate"
+      },
+      {
+        "en": "cultivate an enlightened and responsible citizenry",
+        "level": "advanced"
+      }
+    ],
+    "example": "Education should elevate the caliber of public behavior in shared spaces.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p223",
+    "chinese": "强化团队意识",
+    "expressions": [
+      {
+        "en": "strengthen team spirit",
+        "level": "basic"
+      },
+      {
+        "en": "reinforce a sense of collective identity",
+        "level": "intermediate"
+      },
+      {
+        "en": "forge an unbreakable bond of shared purpose among members",
+        "level": "advanced"
+      }
+    ],
+    "example": "Group projects reinforce a sense of collective identity among students.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p224",
+    "chinese": "发展远程教育",
+    "expressions": [
+      {
+        "en": "develop distance education",
+        "level": "basic"
+      },
+      {
+        "en": "expand remote learning opportunities",
+        "level": "intermediate"
+      },
+      {
+        "en": "democratize education through virtual delivery platforms",
+        "level": "advanced"
+      }
+    ],
+    "example": "The pandemic accelerated efforts to expand remote learning opportunities globally.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p225",
+    "chinese": "改善劳动条件",
+    "expressions": [
+      {
+        "en": "improve working conditions",
+        "level": "basic"
+      },
+      {
+        "en": "enhance the quality of the workplace environment",
+        "level": "intermediate"
+      },
+      {
+        "en": "elevate labor standards to meet humanitarian benchmarks",
+        "level": "advanced"
+      }
+    ],
+    "example": "Labor unions fight to enhance the quality of the workplace environment.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p226",
+    "chinese": "增强环保行动力",
+    "expressions": [
+      {
+        "en": "strengthen environmental action",
+        "level": "basic"
+      },
+      {
+        "en": "amplify the impact of conservation efforts",
+        "level": "intermediate"
+      },
+      {
+        "en": "mobilize collective resolve to turn green rhetoric into reality",
+        "level": "advanced"
+      }
+    ],
+    "example": "Grassroots movements amplify the impact of conservation efforts locally.",
+    "category": "writing",
+    "theme": "environment",
+    "difficulty": 2
+  },
+  {
+    "id": "p227",
+    "chinese": "培养理财观念",
+    "expressions": [
+      {
+        "en": "develop financial literacy",
+        "level": "basic"
+      },
+      {
+        "en": "cultivate sound money-management habits",
+        "level": "intermediate"
+      },
+      {
+        "en": "instill a prudent and strategic approach to personal finance",
+        "level": "advanced"
+      }
+    ],
+    "example": "Schools should cultivate sound money-management habits from an early age.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p228",
+    "chinese": "消除误解",
+    "expressions": [
+      {
+        "en": "clear up misunderstandings",
+        "level": "basic"
+      },
+      {
+        "en": "dispel misconceptions and clarify intent",
+        "level": "intermediate"
+      },
+      {
+        "en": "dismantle the fog of misapprehension that clouds communication",
+        "level": "advanced"
+      }
+    ],
+    "example": "Open dialogue helps dispel misconceptions and clarify intent between parties.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p229",
+    "chinese": "加强知识产权保护",
+    "expressions": [
+      {
+        "en": "strengthen IP protection",
+        "level": "basic"
+      },
+      {
+        "en": "tighten the legal safeguards around intellectual assets",
+        "level": "intermediate"
+      },
+      {
+        "en": "erect an impregnable legal fortress around creative output",
+        "level": "advanced"
+      }
+    ],
+    "example": "Innovation thrives when nations tighten the legal safeguards around intellectual assets.",
+    "category": "writing",
+    "theme": "technology",
+    "difficulty": 2
+  },
+  {
+    "id": "p230",
+    "chinese": "推动数字化进程",
+    "expressions": [
+      {
+        "en": "promote digitalization",
+        "level": "basic"
+      },
+      {
+        "en": "accelerate the shift toward digital operations",
+        "level": "intermediate"
+      },
+      {
+        "en": "propel the wholesale migration to a digitally native paradigm",
+        "level": "advanced"
+      }
+    ],
+    "example": "Government services are accelerating the shift toward digital operations.",
+    "category": "writing",
+    "theme": "technology",
+    "difficulty": 2
+  },
+  {
+    "id": "p231",
+    "chinese": "建立互助机制",
+    "expressions": [
+      {
+        "en": "establish mutual aid mechanisms",
+        "level": "basic"
+      },
+      {
+        "en": "set up systems of reciprocal support",
+        "level": "intermediate"
+      },
+      {
+        "en": "institutionalize a culture of collective care and assistance",
+        "level": "advanced"
+      }
+    ],
+    "example": "Communities set up systems of reciprocal support during natural disasters.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p232",
+    "chinese": "保护个人隐私",
+    "expressions": [
+      {
+        "en": "protect personal privacy",
+        "level": "basic"
+      },
+      {
+        "en": "safeguard individual data from intrusion",
+        "level": "intermediate"
+      },
+      {
+        "en": "defend the sanctity of personal boundaries in the digital realm",
+        "level": "advanced"
+      }
+    ],
+    "example": "Laws must safeguard individual data from intrusion by corporations.",
+    "category": "writing",
+    "theme": "technology",
+    "difficulty": 2
+  },
+  {
+    "id": "p233",
+    "chinese": "丰富文化娱乐",
+    "expressions": [
+      {
+        "en": "enrich cultural entertainment",
+        "level": "basic"
+      },
+      {
+        "en": "diversify leisure and cultural offerings",
+        "level": "intermediate"
+      },
+      {
+        "en": "broaden the spectrum of artistic and recreational experiences",
+        "level": "advanced"
+      }
+    ],
+    "example": "Cities diversify leisure and cultural offerings to improve quality of life.",
+    "category": "writing",
+    "theme": "culture",
+    "difficulty": 2
+  },
+  {
+    "id": "p234",
+    "chinese": "提升服务意识",
+    "expressions": [
+      {
+        "en": "raise service awareness",
+        "level": "basic"
+      },
+      {
+        "en": "cultivate a customer-oriented mindset",
+        "level": "intermediate"
+      },
+      {
+        "en": "embed a culture of attentive and responsive service delivery",
+        "level": "advanced"
+      }
+    ],
+    "example": "Hospitality training cultivates a customer-oriented mindset among staff.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p235",
+    "chinese": "加强家庭教育",
+    "expressions": [
+      {
+        "en": "strengthen family education",
+        "level": "basic"
+      },
+      {
+        "en": "reinforce the role of parents in early learning",
+        "level": "intermediate"
+      },
+      {
+        "en": "elevate the home as the primary crucible of character formation",
+        "level": "advanced"
+      }
+    ],
+    "example": "Society must reinforce the role of parents in early learning and development.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p236",
+    "chinese": "发展循环经济",
+    "expressions": [
+      {
+        "en": "develop a circular economy",
+        "level": "basic"
+      },
+      {
+        "en": "transition toward regenerative economic models",
+        "level": "intermediate"
+      },
+      {
+        "en": "pivot from linear consumption to a closed-loop economic system",
+        "level": "advanced"
+      }
+    ],
+    "example": "Countries are transitioning toward regenerative economic models to reduce waste.",
+    "category": "writing",
+    "theme": "environment",
+    "difficulty": 2
+  },
+  {
+    "id": "p237",
+    "chinese": "提高抗挫折能力",
+    "expressions": [
+      {
+        "en": "improve resilience to setbacks",
+        "level": "basic"
+      },
+      {
+        "en": "build a robust capacity to bounce back from failure",
+        "level": "intermediate"
+      },
+      {
+        "en": "forge an indomitable spirit that rises stronger after every fall",
+        "level": "advanced"
+      }
+    ],
+    "example": "Sports help children build a robust capacity to bounce back from failure.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p238",
+    "chinese": "推动智慧城市建设",
+    "expressions": [
+      {
+        "en": "promote smart city development",
+        "level": "basic"
+      },
+      {
+        "en": "advance the construction of intelligent urban infrastructure",
+        "level": "intermediate"
+      },
+      {
+        "en": "spearhead the transition toward digitally integrated urban ecosystems",
+        "level": "advanced"
+      }
+    ],
+    "example": "5G networks advance the construction of intelligent urban infrastructure.",
+    "category": "translation",
+    "theme": "technology",
+    "difficulty": 3
+  },
+  {
+    "id": "p239",
+    "chinese": "增强安全意识",
+    "expressions": [
+      {
+        "en": "strengthen safety awareness",
+        "level": "basic"
+      },
+      {
+        "en": "heighten vigilance against potential hazards",
+        "level": "intermediate"
+      },
+      {
+        "en": "cultivate an ever-present consciousness of risk prevention",
+        "level": "advanced"
+      }
+    ],
+    "example": "Fire drills heighten vigilance against potential hazards in the workplace.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p240",
+    "chinese": "提升审美修养",
+    "expressions": [
+      {
+        "en": "enhance aesthetic cultivation",
+        "level": "basic"
+      },
+      {
+        "en": "refine one's taste and artistic sensibility",
+        "level": "intermediate"
+      },
+      {
+        "en": "nurture a sophisticated appreciation for beauty in all its forms",
+        "level": "advanced"
+      }
+    ],
+    "example": "Art appreciation courses refine one's taste and artistic sensibility over time.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p241",
+    "chinese": "促进科技成果转化",
+    "expressions": [
+      {
+        "en": "promote the application of scientific achievements",
+        "level": "basic"
+      },
+      {
+        "en": "accelerate the commercialization of research outcomes",
+        "level": "intermediate"
+      },
+      {
+        "en": "bridge the lab-to-market chasm for breakthrough discoveries",
+        "level": "advanced"
+      }
+    ],
+    "example": "Universities must accelerate the commercialization of research outcomes.",
+    "category": "writing",
+    "theme": "technology",
+    "difficulty": 3
+  },
+  {
+    "id": "p242",
+    "chinese": "防止沉迷游戏",
+    "expressions": [
+      {
+        "en": "prevent gaming addiction",
+        "level": "basic"
+      },
+      {
+        "en": "curb excessive engagement with video games",
+        "level": "intermediate"
+      },
+      {
+        "en": "stem the tide of compulsive digital entertainment consumption",
+        "level": "advanced"
+      }
+    ],
+    "example": "Parents must curb excessive engagement with video games among teenagers.",
+    "category": "writing",
+    "theme": "technology",
+    "difficulty": 2
+  },
+  {
+    "id": "p243",
+    "chinese": "改善睡眠质量",
+    "expressions": [
+      {
+        "en": "improve sleep quality",
+        "level": "basic"
+      },
+      {
+        "en": "enhance the restorative value of nightly rest",
+        "level": "intermediate"
+      },
+      {
+        "en": "optimize the physiological conditions for deep and restful sleep",
+        "level": "advanced"
+      }
+    ],
+    "example": "Reducing screen time before bed enhances the restorative value of nightly rest.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p244",
+    "chinese": "建立长期目标",
+    "expressions": [
+      {
+        "en": "set long-term goals",
+        "level": "basic"
+      },
+      {
+        "en": "establish enduring objectives for the future",
+        "level": "intermediate"
+      },
+      {
+        "en": "chart a visionary trajectory that transcends immediate concerns",
+        "level": "advanced"
+      }
+    ],
+    "example": "Successful people establish enduring objectives for the future early in life.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p245",
+    "chinese": "提高执行能力",
+    "expressions": [
+      {
+        "en": "improve execution ability",
+        "level": "basic"
+      },
+      {
+        "en": "strengthen the capacity to translate plans into action",
+        "level": "intermediate"
+      },
+      {
+        "en": "bridge the gap between intention and tangible accomplishment",
+        "level": "advanced"
+      }
+    ],
+    "example": "Project management training strengthens the capacity to translate plans into action.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p246",
+    "chinese": "拓宽信息渠道",
+    "expressions": [
+      {
+        "en": "broaden information channels",
+        "level": "basic"
+      },
+      {
+        "en": "diversify the sources of information",
+        "level": "intermediate"
+      },
+      {
+        "en": "cultivate a rich and varied informational diet",
+        "level": "advanced"
+      }
+    ],
+    "example": "Critical thinkers diversify the sources of information they rely on.",
+    "category": "writing",
+    "theme": "technology",
+    "difficulty": 2
+  },
+  {
+    "id": "p247",
+    "chinese": "引导健康消费",
+    "expressions": [
+      {
+        "en": "guide healthy consumption",
+        "level": "basic"
+      },
+      {
+        "en": "steer consumers toward responsible purchasing",
+        "level": "intermediate"
+      },
+      {
+        "en": "shape consumption patterns toward sustainability and mindfulness",
+        "level": "advanced"
+      }
+    ],
+    "example": "Advertising should steer consumers toward responsible purchasing habits.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p248",
+    "chinese": "提升口语能力",
+    "expressions": [
+      {
+        "en": "improve oral communication skills",
+        "level": "basic"
+      },
+      {
+        "en": "enhance spoken language proficiency",
+        "level": "intermediate"
+      },
+      {
+        "en": "sharpen the fluency and eloquence of verbal expression",
+        "level": "advanced"
+      }
+    ],
+    "example": "Language immersion programs enhance spoken language proficiency dramatically.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p249",
+    "chinese": "强化纪律意识",
+    "expressions": [
+      {
+        "en": "strengthen discipline awareness",
+        "level": "basic"
+      },
+      {
+        "en": "reinforce the importance of self-regulation",
+        "level": "intermediate"
+      },
+      {
+        "en": "internalize the principles of orderly and principled conduct",
+        "level": "advanced"
+      }
+    ],
+    "example": "Military training reinforces the importance of self-regulation in recruits.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p250",
+    "chinese": "减轻环境污染",
+    "expressions": [
+      {
+        "en": "reduce environmental pollution",
+        "level": "basic"
+      },
+      {
+        "en": "mitigate the contamination of natural ecosystems",
+        "level": "intermediate"
+      },
+      {
+        "en": "reverse the tide of ecological degradation at its source",
+        "level": "advanced"
+      }
+    ],
+    "example": "Clean energy helps mitigate the contamination of natural ecosystems worldwide.",
+    "category": "writing",
+    "theme": "environment",
+    "difficulty": 2
+  },
+  {
+    "id": "p251",
+    "chinese": "适应新环境",
+    "expressions": [
+      {
+        "en": "adapt to a new environment",
+        "level": "basic"
+      },
+      {
+        "en": "acclimate to unfamiliar surroundings",
+        "level": "intermediate"
+      },
+      {
+        "en": "seamlessly integrate into a wholly different setting",
+        "level": "advanced"
+      }
+    ],
+    "example": "International students must acclimate to unfamiliar surroundings quickly.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p252",
+    "chinese": "加强诚信建设",
+    "expressions": [
+      {
+        "en": "strengthen integrity building",
+        "level": "basic"
+      },
+      {
+        "en": "reinforce the culture of honesty and trustworthiness",
+        "level": "intermediate"
+      },
+      {
+        "en": "embed the value of good faith into the social contract",
+        "level": "advanced"
+      }
+    ],
+    "example": "Business schools must reinforce the culture of honesty and trustworthiness.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p253",
+    "chinese": "利用大数据",
+    "expressions": [
+      {
+        "en": "leverage big data",
+        "level": "basic"
+      },
+      {
+        "en": "harness the power of vast data sets",
+        "level": "intermediate"
+      },
+      {
+        "en": "extract actionable insights from the ocean of digital information",
+        "level": "advanced"
+      }
+    ],
+    "example": "Companies harness the power of vast data sets to personalize services.",
+    "category": "writing",
+    "theme": "technology",
+    "difficulty": 2
+  },
+  {
+    "id": "p254",
+    "chinese": "保持心态平衡",
+    "expressions": [
+      {
+        "en": "maintain mental balance",
+        "level": "basic"
+      },
+      {
+        "en": "preserve emotional equilibrium",
+        "level": "intermediate"
+      },
+      {
+        "en": "sustain a serene center amid the turbulence of daily life",
+        "level": "advanced"
+      }
+    ],
+    "example": "Meditation helps people preserve emotional equilibrium under stress.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p255",
+    "chinese": "提升文化软实力",
+    "expressions": [
+      {
+        "en": "enhance cultural soft power",
+        "level": "basic"
+      },
+      {
+        "en": "strengthen a nation's cultural influence abroad",
+        "level": "intermediate"
+      },
+      {
+        "en": "project a nation's cultural appeal onto the global stage",
+        "level": "advanced"
+      }
+    ],
+    "example": "Film and music strengthen a nation's cultural influence abroad significantly.",
+    "category": "translation",
+    "theme": "culture",
+    "difficulty": 3
+  },
+  {
+    "id": "p256",
+    "chinese": "改善医疗条件",
+    "expressions": [
+      {
+        "en": "improve medical conditions",
+        "level": "basic"
+      },
+      {
+        "en": "upgrade healthcare infrastructure and services",
+        "level": "intermediate"
+      },
+      {
+        "en": "elevate the standard of clinical care to world-class levels",
+        "level": "advanced"
+      }
+    ],
+    "example": "Rural areas urgently need to upgrade healthcare infrastructure and services.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p257",
+    "chinese": "防止校园欺凌",
+    "expressions": [
+      {
+        "en": "prevent school bullying",
+        "level": "basic"
+      },
+      {
+        "en": "combat harassment in educational settings",
+        "level": "intermediate"
+      },
+      {
+        "en": "root out the scourge of peer victimization from campuses",
+        "level": "advanced"
+      }
+    ],
+    "example": "Schools must combat harassment in educational settings with zero-tolerance policies.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p258",
+    "chinese": "提高公共服务水平",
+    "expressions": [
+      {
+        "en": "improve public services",
+        "level": "basic"
+      },
+      {
+        "en": "elevate the quality of services for citizens",
+        "level": "intermediate"
+      },
+      {
+        "en": "deliver a superior standard of civic amenity to the populace",
+        "level": "advanced"
+      }
+    ],
+    "example": "Digital platforms elevate the quality of services for citizens dramatically.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p259",
+    "chinese": "培养艺术素养",
+    "expressions": [
+      {
+        "en": "cultivate artistic literacy",
+        "level": "basic"
+      },
+      {
+        "en": "nurture an appreciation for the arts",
+        "level": "intermediate"
+      },
+      {
+        "en": "imbue individuals with a refined sensibility for creative expression",
+        "level": "advanced"
+      }
+    ],
+    "example": "Museums nurture an appreciation for the arts among visitors of all ages.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p260",
+    "chinese": "适应社会发展",
+    "expressions": [
+      {
+        "en": "adapt to social development",
+        "level": "basic"
+      },
+      {
+        "en": "adjust to the pace of societal progress",
+        "level": "intermediate"
+      },
+      {
+        "en": "remain fluid and responsive to the currents of social evolution",
+        "level": "advanced"
+      }
+    ],
+    "example": "Curricula must adjust to the pace of societal progress to stay relevant.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p261",
+    "chinese": "减少资源浪费",
+    "expressions": [
+      {
+        "en": "reduce resource waste",
+        "level": "basic"
+      },
+      {
+        "en": "minimize the squandering of valuable assets",
+        "level": "intermediate"
+      },
+      {
+        "en": "curb the profligate depletion of scarce resources",
+        "level": "advanced"
+      }
+    ],
+    "example": "The circular economy aims to minimize the squandering of valuable assets.",
+    "category": "writing",
+    "theme": "environment",
+    "difficulty": 2
+  },
+  {
+    "id": "p262",
+    "chinese": "增强创新意识",
+    "expressions": [
+      {
+        "en": "enhance innovation awareness",
+        "level": "basic"
+      },
+      {
+        "en": "foster a mindset oriented toward novelty",
+        "level": "intermediate"
+      },
+      {
+        "en": "cultivate a restless drive to challenge the status quo",
+        "level": "advanced"
+      }
+    ],
+    "example": "Design thinking workshops foster a mindset oriented toward novelty and improvement.",
+    "category": "writing",
+    "theme": "technology",
+    "difficulty": 2
+  },
+  {
+    "id": "p263",
+    "chinese": "改善亲子关系",
+    "expressions": [
+      {
+        "en": "improve parent-child relationships",
+        "level": "basic"
+      },
+      {
+        "en": "strengthen the bond between parents and children",
+        "level": "intermediate"
+      },
+      {
+        "en": "nurture a deep and trusting intergenerational connection",
+        "level": "advanced"
+      }
+    ],
+    "example": "Family activities strengthen the bond between parents and children over time.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p264",
+    "chinese": "提高文化修养",
+    "expressions": [
+      {
+        "en": "improve cultural attainment",
+        "level": "basic"
+      },
+      {
+        "en": "elevate one's level of cultural sophistication",
+        "level": "intermediate"
+      },
+      {
+        "en": "cultivate a refined and worldly intellectual disposition",
+        "level": "advanced"
+      }
+    ],
+    "example": "Reading classic literature elevates one's level of cultural sophistication.",
+    "category": "writing",
+    "theme": "culture",
+    "difficulty": 2
+  },
+  {
+    "id": "p265",
+    "chinese": "推动医疗改革",
+    "expressions": [
+      {
+        "en": "promote healthcare reform",
+        "level": "basic"
+      },
+      {
+        "en": "drive systemic improvements in medical services",
+        "level": "intermediate"
+      },
+      {
+        "en": "overhaul the healthcare apparatus for equitable and efficient delivery",
+        "level": "advanced"
+      }
+    ],
+    "example": "Aging populations demand that we drive systemic improvements in medical services.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p266",
+    "chinese": "构建和谐社会",
+    "expressions": [
+      {
+        "en": "build a harmonious society",
+        "level": "basic"
+      },
+      {
+        "en": "construct a peaceful and cohesive social order",
+        "level": "intermediate"
+      },
+      {
+        "en": "weave a social fabric characterized by mutual respect and stability",
+        "level": "advanced"
+      }
+    ],
+    "example": "Fair policies construct a peaceful and cohesive social order over time.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p267",
+    "chinese": "培养独立思考能力",
+    "expressions": [
+      {
+        "en": "develop the ability to think independently",
+        "level": "basic"
+      },
+      {
+        "en": "nurture the capacity for autonomous reasoning",
+        "level": "intermediate"
+      },
+      {
+        "en": "foster a mind that questions rather than merely absorbs",
+        "level": "advanced"
+      }
+    ],
+    "example": "Debate clubs nurture the capacity for autonomous reasoning in students.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p268",
+    "chinese": "完善社会保障",
+    "expressions": [
+      {
+        "en": "improve social security",
+        "level": "basic"
+      },
+      {
+        "en": "strengthen the social safety net",
+        "level": "intermediate"
+      },
+      {
+        "en": "fortify the institutional buffers against life's uncertainties",
+        "level": "advanced"
+      }
+    ],
+    "example": "Governments must strengthen the social safety net for vulnerable populations.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p269",
+    "chinese": "重视职业教育",
+    "expressions": [
+      {
+        "en": "value vocational education",
+        "level": "basic"
+      },
+      {
+        "en": "attach greater importance to skills-based training",
+        "level": "intermediate"
+      },
+      {
+        "en": "elevate technical and vocational training to equal status with academic education",
+        "level": "advanced"
+      }
+    ],
+    "example": "Germany attaches greater importance to skills-based training through its dual system.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p270",
+    "chinese": "消除就业歧视",
+    "expressions": [
+      {
+        "en": "eliminate employment discrimination",
+        "level": "basic"
+      },
+      {
+        "en": "dismantle biases in hiring practices",
+        "level": "intermediate"
+      },
+      {
+        "en": "purge the labor market of prejudicial barriers to opportunity",
+        "level": "advanced"
+      }
+    ],
+    "example": "Laws must dismantle biases in hiring practices based on gender or age.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p271",
+    "chinese": "激发学习动力",
+    "expressions": [
+      {
+        "en": "motivate learning",
+        "level": "basic"
+      },
+      {
+        "en": "ignite the inner drive to acquire knowledge",
+        "level": "intermediate"
+      },
+      {
+        "en": "catalyze an intrinsic hunger for intellectual growth",
+        "level": "advanced"
+      }
+    ],
+    "example": "Inspiring teachers ignite the inner drive to acquire knowledge in students.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p272",
+    "chinese": "保护自然环境",
+    "expressions": [
+      {
+        "en": "protect the natural environment",
+        "level": "basic"
+      },
+      {
+        "en": "preserve the integrity of natural ecosystems",
+        "level": "intermediate"
+      },
+      {
+        "en": "act as stewards of the planet's irreplaceable natural heritage",
+        "level": "advanced"
+      }
+    ],
+    "example": "Every individual can help preserve the integrity of natural ecosystems.",
+    "category": "writing",
+    "theme": "environment",
+    "difficulty": 1
+  },
+  {
+    "id": "p273",
+    "chinese": "推动科技伦理建设",
+    "expressions": [
+      {
+        "en": "promote ethics in technology",
+        "level": "basic"
+      },
+      {
+        "en": "advance the moral framework for technological development",
+        "level": "intermediate"
+      },
+      {
+        "en": "embed ethical guardrails into the architecture of innovation",
+        "level": "advanced"
+      }
+    ],
+    "example": "We must advance the moral framework for technological development before it is too late.",
+    "category": "writing",
+    "theme": "technology",
+    "difficulty": 3
+  },
+  {
+    "id": "p274",
+    "chinese": "加强心理辅导",
+    "expressions": [
+      {
+        "en": "strengthen psychological counseling",
+        "level": "basic"
+      },
+      {
+        "en": "expand access to mental health support services",
+        "level": "intermediate"
+      },
+      {
+        "en": "weave a comprehensive web of emotional care within institutions",
+        "level": "advanced"
+      }
+    ],
+    "example": "Schools should expand access to mental health support services for all students.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p275",
+    "chinese": "抓住发展机遇",
+    "expressions": [
+      {
+        "en": "seize development opportunities",
+        "level": "basic"
+      },
+      {
+        "en": "capitalize on windows of growth potential",
+        "level": "intermediate"
+      },
+      {
+        "en": "position oneself to ride the wave of transformative change",
+        "level": "advanced"
+      }
+    ],
+    "example": "Developing nations must capitalize on windows of growth potential rapidly.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p276",
+    "chinese": "加强体育锻炼意识",
+    "expressions": [
+      {
+        "en": "raise awareness of physical exercise",
+        "level": "basic"
+      },
+      {
+        "en": "heighten appreciation for regular physical activity",
+        "level": "intermediate"
+      },
+      {
+        "en": "cultivate a societal norm of active and vigorous living",
+        "level": "advanced"
+      }
+    ],
+    "example": "Public campaigns heighten appreciation for regular physical activity.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p277",
+    "chinese": "优化学习环境",
+    "expressions": [
+      {
+        "en": "optimize the learning environment",
+        "level": "basic"
+      },
+      {
+        "en": "improve the conditions for effective study",
+        "level": "intermediate"
+      },
+      {
+        "en": "craft a physical and psychological space conducive to deep learning",
+        "level": "advanced"
+      }
+    ],
+    "example": "Quiet study zones improve the conditions for effective study on campus.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p278",
+    "chinese": "推动慈善事业",
+    "expressions": [
+      {
+        "en": "promote charitable causes",
+        "level": "basic"
+      },
+      {
+        "en": "advance philanthropic initiatives",
+        "level": "intermediate"
+      },
+      {
+        "en": "catalyze a culture of generosity that permeates all levels of society",
+        "level": "advanced"
+      }
+    ],
+    "example": "Wealthy individuals can advance philanthropic initiatives that benefit millions.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p279",
+    "chinese": "降低生活成本",
+    "expressions": [
+      {
+        "en": "reduce the cost of living",
+        "level": "basic"
+      },
+      {
+        "en": "make daily life more affordable",
+        "level": "intermediate"
+      },
+      {
+        "en": "ease the financial strain on household budgets",
+        "level": "advanced"
+      }
+    ],
+    "example": "Subsidized public transport makes daily life more affordable for commuters.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p280",
+    "chinese": "提高阅读能力",
+    "expressions": [
+      {
+        "en": "improve reading ability",
+        "level": "basic"
+      },
+      {
+        "en": "enhance reading comprehension and speed",
+        "level": "intermediate"
+      },
+      {
+        "en": "sharpen the capacity for deep textual analysis and synthesis",
+        "level": "advanced"
+      }
+    ],
+    "example": "Daily practice enhances reading comprehension and speed dramatically.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p281",
+    "chinese": "加强国防教育",
+    "expressions": [
+      {
+        "en": "strengthen national defense education",
+        "level": "basic"
+      },
+      {
+        "en": "bolster public understanding of security matters",
+        "level": "intermediate"
+      },
+      {
+        "en": "cultivate an informed citizenry aware of the imperatives of national security",
+        "level": "advanced"
+      }
+    ],
+    "example": "Schools should bolster public understanding of security matters through civic education.",
+    "category": "translation",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p282",
+    "chinese": "减少垃圾产生",
+    "expressions": [
+      {
+        "en": "reduce waste generation",
+        "level": "basic"
+      },
+      {
+        "en": "minimize the production of refuse",
+        "level": "intermediate"
+      },
+      {
+        "en": "stem the relentless flow of discarded materials into landfills",
+        "level": "advanced"
+      }
+    ],
+    "example": "Reusable packaging helps minimize the production of refuse in daily life.",
+    "category": "writing",
+    "theme": "environment",
+    "difficulty": 2
+  },
+  {
+    "id": "p283",
+    "chinese": "提高综合素质",
+    "expressions": [
+      {
+        "en": "improve overall quality",
+        "level": "basic"
+      },
+      {
+        "en": "enhance one's all-around competence",
+        "level": "intermediate"
+      },
+      {
+        "en": "develop a well-rounded profile of capabilities and attributes",
+        "level": "advanced"
+      }
+    ],
+    "example": "Extracurricular activities enhance one's all-around competence beyond academics.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p284",
+    "chinese": "保护濒危物种",
+    "expressions": [
+      {
+        "en": "protect endangered species",
+        "level": "basic"
+      },
+      {
+        "en": "safeguard threatened wildlife from extinction",
+        "level": "intermediate"
+      },
+      {
+        "en": "halt the precipitous decline of biodiversity on the brink",
+        "level": "advanced"
+      }
+    ],
+    "example": "Conservation programs safeguard threatened wildlife from extinction worldwide.",
+    "category": "writing",
+    "theme": "environment",
+    "difficulty": 2
+  },
+  {
+    "id": "p285",
+    "chinese": "促进公平正义",
+    "expressions": [
+      {
+        "en": "promote fairness and justice",
+        "level": "basic"
+      },
+      {
+        "en": "advance the cause of equity and the rule of law",
+        "level": "intermediate"
+      },
+      {
+        "en": "uphold the principles of impartiality as the bedrock of society",
+        "level": "advanced"
+      }
+    ],
+    "example": "An independent judiciary advances the cause of equity and the rule of law.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p286",
+    "chinese": "传播积极理念",
+    "expressions": [
+      {
+        "en": "spread positive ideas",
+        "level": "basic"
+      },
+      {
+        "en": "disseminate uplifting and constructive messages",
+        "level": "intermediate"
+      },
+      {
+        "en": "sow the seeds of optimism and proactive engagement across communities",
+        "level": "advanced"
+      }
+    ],
+    "example": "Media should disseminate uplifting and constructive messages to the public.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p287",
+    "chinese": "培养应变能力",
+    "expressions": [
+      {
+        "en": "develop adaptability",
+        "level": "basic"
+      },
+      {
+        "en": "cultivate flexibility in the face of change",
+        "level": "intermediate"
+      },
+      {
+        "en": "hone the agility to pivot gracefully amid disruption",
+        "level": "advanced"
+      }
+    ],
+    "example": "Startup experience cultivates flexibility in the face of change among entrepreneurs.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p288",
+    "chinese": "提升品牌价值",
+    "expressions": [
+      {
+        "en": "enhance brand value",
+        "level": "basic"
+      },
+      {
+        "en": "elevate the reputation and perceived worth of a brand",
+        "level": "intermediate"
+      },
+      {
+        "en": "cultivate an aura of prestige and trust around a commercial identity",
+        "level": "advanced"
+      }
+    ],
+    "example": "Consistent quality elevates the reputation and perceived worth of a brand.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p289",
+    "chinese": "健全监督机制",
+    "expressions": [
+      {
+        "en": "improve oversight mechanisms",
+        "level": "basic"
+      },
+      {
+        "en": "strengthen the systems of checks and balances",
+        "level": "intermediate"
+      },
+      {
+        "en": "institute a robust and transparent accountability framework",
+        "level": "advanced"
+      }
+    ],
+    "example": "Corporate governance requires strengthened systems of checks and balances.",
+    "category": "translation",
+    "theme": "society",
+    "difficulty": 3
+  },
+  {
+    "id": "p290",
+    "chinese": "提高教学质量",
+    "expressions": [
+      {
+        "en": "improve teaching quality",
+        "level": "basic"
+      },
+      {
+        "en": "raise the caliber of classroom instruction",
+        "level": "intermediate"
+      },
+      {
+        "en": "pursue pedagogical excellence through continuous refinement",
+        "level": "advanced"
+      }
+    ],
+    "example": "Teacher training programs raise the caliber of classroom instruction nationwide.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p291",
+    "chinese": "应对突发危机",
+    "expressions": [
+      {
+        "en": "respond to sudden crises",
+        "level": "basic"
+      },
+      {
+        "en": "manage unexpected emergencies effectively",
+        "level": "intermediate"
+      },
+      {
+        "en": "mount a swift and coordinated response to unforeseen calamities",
+        "level": "advanced"
+      }
+    ],
+    "example": "Governments must manage unexpected emergencies effectively to protect citizens.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p292",
+    "chinese": "促进学术交流",
+    "expressions": [
+      {
+        "en": "promote academic exchange",
+        "level": "basic"
+      },
+      {
+        "en": "facilitate the cross-pollination of scholarly ideas",
+        "level": "intermediate"
+      },
+      {
+        "en": "weave a global web of intellectual discourse and collaboration",
+        "level": "advanced"
+      }
+    ],
+    "example": "International conferences facilitate the cross-pollination of scholarly ideas.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p293",
+    "chinese": "增强法律观念",
+    "expressions": [
+      {
+        "en": "strengthen legal awareness",
+        "level": "basic"
+      },
+      {
+        "en": "reinforce respect for the rule of law",
+        "level": "intermediate"
+      },
+      {
+        "en": "embed a deeply ingrained culture of legal compliance in society",
+        "level": "advanced"
+      }
+    ],
+    "example": "Civic education should reinforce respect for the rule of law from an early age.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p294",
+    "chinese": "改善网络环境",
+    "expressions": [
+      {
+        "en": "improve the online environment",
+        "level": "basic"
+      },
+      {
+        "en": "cleanse the digital space of harmful content",
+        "level": "intermediate"
+      },
+      {
+        "en": "cultivate a wholesome and constructive online ecosystem",
+        "level": "advanced"
+      }
+    ],
+    "example": "Platforms must cleanse the digital space of harmful content for young users.",
+    "category": "writing",
+    "theme": "technology",
+    "difficulty": 2
+  },
+  {
+    "id": "p295",
+    "chinese": "强化实践环节",
+    "expressions": [
+      {
+        "en": "strengthen practical components",
+        "level": "basic"
+      },
+      {
+        "en": "bolster the hands-on aspects of learning",
+        "level": "intermediate"
+      },
+      {
+        "en": "embed experiential rigor into the core of the curriculum",
+        "level": "advanced"
+      }
+    ],
+    "example": "Engineering programs bolster the hands-on aspects of learning through lab work.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  },
+  {
+    "id": "p296",
+    "chinese": "减轻经济负担",
+    "expressions": [
+      {
+        "en": "reduce financial burden",
+        "level": "basic"
+      },
+      {
+        "en": "lighten the economic load on families",
+        "level": "intermediate"
+      },
+      {
+        "en": "alleviate the monetary pressures that weigh on households",
+        "level": "advanced"
+      }
+    ],
+    "example": "Scholarships lighten the economic load on families with college-bound children.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p297",
+    "chinese": "挖掘创新潜力",
+    "expressions": [
+      {
+        "en": "tap into innovative potential",
+        "level": "basic"
+      },
+      {
+        "en": "unlock the latent capacity for breakthrough ideas",
+        "level": "intermediate"
+      },
+      {
+        "en": "excavate the deep reservoirs of ingenuity within organizations",
+        "level": "advanced"
+      }
+    ],
+    "example": "Hackathons unlock the latent capacity for breakthrough ideas among developers.",
+    "category": "writing",
+    "theme": "technology",
+    "difficulty": 2
+  },
+  {
+    "id": "p298",
+    "chinese": "培育新兴产业",
+    "expressions": [
+      {
+        "en": "nurture emerging industries",
+        "level": "basic"
+      },
+      {
+        "en": "cultivate new and promising economic sectors",
+        "level": "intermediate"
+      },
+      {
+        "en": "incubate the industries that will define the economic landscape of tomorrow",
+        "level": "advanced"
+      }
+    ],
+    "example": "Government funds cultivate new and promising economic sectors like clean energy.",
+    "category": "writing",
+    "theme": "technology",
+    "difficulty": 2
+  },
+  {
+    "id": "p299",
+    "chinese": "提升公民道德",
+    "expressions": [
+      {
+        "en": "enhance civic morality",
+        "level": "basic"
+      },
+      {
+        "en": "elevate the ethical standards of the public",
+        "level": "intermediate"
+      },
+      {
+        "en": "cultivate a society steeped in virtue and moral clarity",
+        "level": "advanced"
+      }
+    ],
+    "example": "Community service programs elevate the ethical standards of the public.",
+    "category": "writing",
+    "theme": "society",
+    "difficulty": 2
+  },
+  {
+    "id": "p300",
+    "chinese": "将理论付诸实践",
+    "expressions": [
+      {
+        "en": "put theory into practice",
+        "level": "basic"
+      },
+      {
+        "en": "translate abstract concepts into concrete action",
+        "level": "intermediate"
+      },
+      {
+        "en": "bridge the perennial divide between intellectual understanding and tangible execution",
+        "level": "advanced"
+      }
+    ],
+    "example": "The ultimate goal of education is to translate abstract concepts into concrete action.",
+    "category": "writing",
+    "theme": "education",
+    "difficulty": 2
+  }
+]

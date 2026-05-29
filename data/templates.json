@@ -1,0 +1,401 @@
+[
+  {
+    "id": "t1",
+    "category": "opening",
+    "label": "引出话题",
+    "structure": "With the rapid development of ___, there is a growing concern over ___.",
+    "example": "With the rapid development of AI, there is a growing concern over job displacement."
+  },
+  {
+    "id": "t2",
+    "category": "opening",
+    "label": "现象描述",
+    "structure": "In recent years, ___ has become a common phenomenon in our daily life.",
+    "example": "In recent years, online learning has become a common phenomenon in our daily life."
+  },
+  {
+    "id": "t3",
+    "category": "opening",
+    "label": "观点引入",
+    "structure": "There is a heated debate over whether ___. Opinions vary from person to person.",
+    "example": "There is a heated debate over whether college graduates should start their own businesses."
+  },
+  {
+    "id": "t4",
+    "category": "opening",
+    "label": "背景铺垫",
+    "structure": "Against the backdrop of ___, the issue of ___ has aroused widespread attention.",
+    "example": "Against the backdrop of globalization, the issue of cultural identity has aroused widespread attention."
+  },
+  {
+    "id": "t5",
+    "category": "opening",
+    "label": "问题引入",
+    "structure": "Nowadays, ___ has increasingly become a focus of public concern, triggering intensive discussions across society.",
+    "example": "Nowadays, mental health among college students has increasingly become a focus of public concern, triggering intensive discussions across society."
+  },
+  {
+    "id": "t6",
+    "category": "opening",
+    "label": "名言引入",
+    "structure": "As the saying goes, \"___\". This proverb rings especially true when it comes to ___.",
+    "example": "As the saying goes, \"Where there is a will, there is a way.\" This proverb rings especially true when it comes to overcoming academic challenges."
+  },
+  {
+    "id": "t7",
+    "category": "expressing opinions",
+    "label": "个人观点",
+    "structure": "As far as I am concerned, ___. I hold this view partly because ___ and partly because ___.",
+    "example": "As far as I am concerned, AI should be embraced rather than feared. I hold this view partly because it boosts efficiency and partly because it creates new opportunities."
+  },
+  {
+    "id": "t8",
+    "category": "expressing opinions",
+    "label": "明确立场",
+    "structure": "From my perspective, ___. The reasons are threefold.",
+    "example": "From my perspective, studying abroad is a valuable experience. The reasons are threefold."
+  },
+  {
+    "id": "t9",
+    "category": "expressing opinions",
+    "label": "普遍共识",
+    "structure": "It is widely acknowledged that ___. Nevertheless, some people argue that ___.",
+    "example": "It is widely acknowledged that education plays a vital role in personal development. Nevertheless, some people argue that practical experience matters more."
+  },
+  {
+    "id": "t10",
+    "category": "expressing opinions",
+    "label": "公认观点",
+    "structure": "It is universally recognized that ___. There is no denying that ___.",
+    "example": "It is universally recognized that reading broadens one's horizons. There is no denying that it remains an irreplaceable habit."
+  },
+  {
+    "id": "t11",
+    "category": "expressing opinions",
+    "label": "权衡观点",
+    "structure": "While I acknowledge that ___, I firmly believe that ___ outweighs the drawbacks.",
+    "example": "While I acknowledge that social media can be distracting, I firmly believe that its benefits outweigh the drawbacks."
+  },
+  {
+    "id": "t12",
+    "category": "expressing advantages",
+    "label": "列举好处",
+    "structure": "On the one hand, ___. Firstly, ___. Secondly, ___.",
+    "example": "On the one hand, technology has made life more convenient. Firstly, communication is instant. Secondly, information is readily accessible."
+  },
+  {
+    "id": "t13",
+    "category": "expressing advantages",
+    "label": "双面优势",
+    "structure": "The advantages of ___ can be seen in two main aspects. For one thing, ___. For another, ___.",
+    "example": "The advantages of online education can be seen in two main aspects. For one thing, it is highly flexible. For another, it reduces the cost of learning."
+  },
+  {
+    "id": "t14",
+    "category": "expressing advantages",
+    "label": "显著优势",
+    "structure": "Needless to say, ___ brings considerable benefits in terms of ___ and ___.",
+    "example": "Needless to say, regular exercise brings considerable benefits in terms of physical health and mental well-being."
+  },
+  {
+    "id": "t15",
+    "category": "expressing disadvantages",
+    "label": "列举弊端",
+    "structure": "On the other hand, ___. The most obvious drawback is that ___.",
+    "example": "On the other hand, technology has its downsides. The most obvious drawback is that people are becoming overly dependent on it."
+  },
+  {
+    "id": "t16",
+    "category": "expressing disadvantages",
+    "label": "双面劣势",
+    "structure": "Despite its merits, ___ is not without problems. A major concern is that ___.",
+    "example": "Despite its merits, the gig economy is not without problems. A major concern is that workers lack job security."
+  },
+  {
+    "id": "t17",
+    "category": "expressing disadvantages",
+    "label": "权衡利弊",
+    "structure": "Every coin has two sides. While ___, we should not turn a blind eye to the fact that ___.",
+    "example": "Every coin has two sides. While online shopping is convenient, we should not turn a blind eye to the fact that it fuels overconsumption."
+  },
+  {
+    "id": "t18",
+    "category": "expressing reasons",
+    "label": "原因分析",
+    "structure": "Several factors contribute to ___. First and foremost, ___. In addition, ___.",
+    "example": "Several factors contribute to environmental pollution. First and foremost, industrial emissions. In addition, the increasing number of private cars."
+  },
+  {
+    "id": "t19",
+    "category": "expressing reasons",
+    "label": "多因素分析",
+    "structure": "There are a variety of reasons accounting for ___. To begin with, ___. Furthermore, ___.",
+    "example": "There are a variety of reasons accounting for this trend. To begin with, economic growth. Furthermore, changing social values."
+  },
+  {
+    "id": "t20",
+    "category": "expressing reasons",
+    "label": "归因现象",
+    "structure": "This phenomenon can be attributed to the following factors: ___, ___, and ___.",
+    "example": "This phenomenon can be attributed to the following factors: the rising cost of living, changing career expectations, and the influence of social media."
+  },
+  {
+    "id": "t21",
+    "category": "expressing reasons",
+    "label": "深层原因",
+    "structure": "The underlying reasons for ___ are both complex and multifaceted. At its core, ___.",
+    "example": "The underlying reasons for youth unemployment are both complex and multifaceted. At its core, there is a mismatch between education and market demand."
+  },
+  {
+    "id": "t22",
+    "category": "expressing reasons",
+    "label": "因果链条",
+    "structure": "___ is largely driven by ___, which in turn results in ___.",
+    "example": "The brain drain is largely driven by limited domestic opportunities, which in turn results in a shortage of skilled professionals."
+  },
+  {
+    "id": "t23",
+    "category": "expressing influence",
+    "label": "积极影响",
+    "structure": "___ has exerted a profound impact on ___, particularly in terms of ___.",
+    "example": "Digitalization has exerted a profound impact on traditional industries, particularly in terms of operational efficiency."
+  },
+  {
+    "id": "t24",
+    "category": "expressing influence",
+    "label": "双重影响",
+    "structure": "___ brings both opportunities and challenges. On the positive side, ___. On the negative side, ___.",
+    "example": "Globalization brings both opportunities and challenges. On the positive side, it promotes cultural exchange. On the negative side, it threatens local traditions."
+  },
+  {
+    "id": "t25",
+    "category": "expressing influence",
+    "label": "深远影响",
+    "structure": "The impact of ___ extends far beyond ___, influencing everything from ___ to ___.",
+    "example": "The impact of the internet extends far beyond communication, influencing everything from education to healthcare."
+  },
+  {
+    "id": "t26",
+    "category": "expressing influence",
+    "label": "连锁效应",
+    "structure": "___ not only ___, but also ___, thereby creating a ripple effect on the entire society.",
+    "example": "Urbanization not only reshapes the physical landscape, but also transforms social relationships, thereby creating a ripple effect on the entire society."
+  },
+  {
+    "id": "t27",
+    "category": "expressing solutions",
+    "label": "建议措施",
+    "structure": "It is high time that we took effective measures to ___. Only by doing so can we ___.",
+    "example": "It is high time that we took effective measures to reduce carbon emissions. Only by doing so can we ensure a sustainable future."
+  },
+  {
+    "id": "t28",
+    "category": "expressing solutions",
+    "label": "多方努力",
+    "structure": "To tackle this issue, joint efforts from ___, ___, and ___ are required.",
+    "example": "To tackle this issue, joint efforts from the government, educational institutions, and individuals are required."
+  },
+  {
+    "id": "t29",
+    "category": "expressing solutions",
+    "label": "多方协作",
+    "structure": "Addressing ___ requires a multi-pronged approach. On the governmental level, ___. On the individual level, ___.",
+    "example": "Addressing climate change requires a multi-pronged approach. On the governmental level, stricter regulations are needed. On the individual level, everyone should adopt a greener lifestyle."
+  },
+  {
+    "id": "t30",
+    "category": "expressing solutions",
+    "label": "倒装强调",
+    "structure": "Only in this way can we ___. There is no shortcut to ___.",
+    "example": "Only in this way can we achieve sustainable development. There is no shortcut to environmental protection."
+  },
+  {
+    "id": "t31",
+    "category": "expressing solutions",
+    "label": "紧迫呼吁",
+    "structure": "If we do not act now, ___. Therefore, immediate steps must be taken to ___.",
+    "example": "If we do not act now, the situation will only deteriorate. Therefore, immediate steps must be taken to reverse this trend."
+  },
+  {
+    "id": "t32",
+    "category": "expressing examples",
+    "label": "举例说明",
+    "structure": "A good case in point is ___. ___ serves as a typical example.",
+    "example": "A good case in point is the sharing economy. Bike-sharing services serve as a typical example."
+  },
+  {
+    "id": "t33",
+    "category": "expressing examples",
+    "label": "数据引用",
+    "structure": "According to a recent survey, ___. Statistics show that ___.",
+    "example": "According to a recent survey, over 70% of college students use AI tools. Statistics show that this number is still rising."
+  },
+  {
+    "id": "t34",
+    "category": "expressing examples",
+    "label": "实例论证",
+    "structure": "Take ___ as an example. This vividly illustrates that ___.",
+    "example": "Take the success of electric vehicles as an example. This vividly illustrates that green technology can be both profitable and sustainable."
+  },
+  {
+    "id": "t35",
+    "category": "expressing examples",
+    "label": "亲身经历",
+    "structure": "I can think of no better illustration than ___. From my own experience, ___.",
+    "example": "I can think of no better illustration than volunteering. From my own experience, it has broadened my perspective on social issues."
+  },
+  {
+    "id": "t36",
+    "category": "expressing comparison",
+    "label": "对比分析",
+    "structure": "Compared with ___, ___ is more ___ in that ___.",
+    "example": "Compared with traditional classrooms, online learning is more flexible in that students can learn at their own pace."
+  },
+  {
+    "id": "t37",
+    "category": "expressing comparison",
+    "label": "今昔对比",
+    "structure": "In the past, ___ used to ___. By contrast, nowadays ___.",
+    "example": "In the past, people used to rely on newspapers for information. By contrast, nowadays social media has become the primary news source."
+  },
+  {
+    "id": "t38",
+    "category": "expressing comparison",
+    "label": "类比论证",
+    "structure": "___ is to ___ what ___ is to ___. Both share the common feature that ___.",
+    "example": "A good education is to personal growth what fertile soil is to a plant. Both share the common feature that they provide essential nourishment."
+  },
+  {
+    "id": "t39",
+    "category": "expressing social phenomena",
+    "label": "现象剖析",
+    "structure": "A growing number of people are beginning to realize that ___. This shift in public awareness reflects ___.",
+    "example": "A growing number of people are beginning to realize that mental health is as important as physical health. This shift in public awareness reflects a more mature understanding of well-being."
+  },
+  {
+    "id": "t40",
+    "category": "expressing social phenomena",
+    "label": "趋势观察",
+    "structure": "There is a growing tendency for ___ to ___. This trend is particularly evident among ___.",
+    "example": "There is a growing tendency for young people to pursue freelance careers. This trend is particularly evident among recent graduates."
+  },
+  {
+    "id": "t41",
+    "category": "expressing social phenomena",
+    "label": "新现象解读",
+    "structure": "The rise of ___ has fundamentally changed the way we ___. Whether this is a blessing or a curse remains a matter of debate.",
+    "example": "The rise of short-video platforms has fundamentally changed the way we consume information. Whether this is a blessing or a curse remains a matter of debate."
+  },
+  {
+    "id": "t42",
+    "category": "expressing social phenomena",
+    "label": "现象反思",
+    "structure": "It is not uncommon to see ___. This seemingly trivial phenomenon actually mirrors deeper social changes.",
+    "example": "It is not uncommon to see people glued to their phones on public transport. This seemingly trivial phenomenon actually mirrors deeper social changes."
+  },
+  {
+    "id": "t43",
+    "category": "expressing importance",
+    "label": "强调重要性",
+    "structure": "___ plays a vital role in ___. Without ___, it would be difficult to ___.",
+    "example": "Critical thinking plays a vital role in academic success. Without it, it would be difficult to distinguish facts from opinions."
+  },
+  {
+    "id": "t44",
+    "category": "expressing importance",
+    "label": "不可或缺",
+    "structure": "The importance of ___ cannot be overstated. It serves as the cornerstone of ___.",
+    "example": "The importance of integrity cannot be overstated. It serves as the cornerstone of a trustworthy society."
+  },
+  {
+    "id": "t45",
+    "category": "expressing importance",
+    "label": "优先事项",
+    "structure": "Nothing is more important than ___. ___ should be placed at the top of the agenda.",
+    "example": "Nothing is more important than addressing climate change. Environmental protection should be placed at the top of the agenda."
+  },
+  {
+    "id": "t46",
+    "category": "expressing trends",
+    "label": "趋势描述",
+    "structure": "There is no doubt that ___ will continue to ___ in the foreseeable future.",
+    "example": "There is no doubt that AI will continue to reshape the job market in the foreseeable future."
+  },
+  {
+    "id": "t47",
+    "category": "expressing trends",
+    "label": "增长趋势",
+    "structure": "The past decade has witnessed a dramatic increase in ___. This upward trend shows no sign of slowing down.",
+    "example": "The past decade has witnessed a dramatic increase in e-commerce transactions. This upward trend shows no sign of slowing down."
+  },
+  {
+    "id": "t48",
+    "category": "expressing concern",
+    "label": "表达担忧",
+    "structure": "There is growing concern that ___. If left unchecked, this could lead to ___.",
+    "example": "There is growing concern that AI-powered surveillance could infringe on privacy. If left unchecked, this could lead to a range of ethical issues."
+  },
+  {
+    "id": "t49",
+    "category": "expressing concern",
+    "label": "警示后果",
+    "structure": "We cannot afford to ignore ___. The consequences of inaction would be ___.",
+    "example": "We cannot afford to ignore the mental health crisis among students. The consequences of inaction would be devastating for an entire generation."
+  },
+  {
+    "id": "t50",
+    "category": "expressing responsibility",
+    "label": "责任共担",
+    "structure": "It is the collective responsibility of ___ to ___. No single entity can tackle this challenge alone.",
+    "example": "It is the collective responsibility of governments, corporations, and citizens to protect the environment. No single entity can tackle this challenge alone."
+  },
+  {
+    "id": "t51",
+    "category": "expressing responsibility",
+    "label": "个人责任",
+    "structure": "As college students, it is our duty to ___. We should take the initiative to ___.",
+    "example": "As college students, it is our duty to stay informed about social issues. We should take the initiative to contribute to our communities."
+  },
+  {
+    "id": "t52",
+    "category": "conclusion",
+    "label": "总结观点",
+    "structure": "From what has been discussed above, we may safely draw the conclusion that ___.",
+    "example": "From what has been discussed above, we may safely draw the conclusion that protecting the environment is everyone's responsibility."
+  },
+  {
+    "id": "t53",
+    "category": "conclusion",
+    "label": "建议措施",
+    "structure": "It is high time that we took effective measures to ___. Only by doing so can we ___.",
+    "example": "It is high time that we took effective measures to reduce carbon emissions. Only by doing so can we ensure a sustainable future."
+  },
+  {
+    "id": "t54",
+    "category": "conclusion",
+    "label": "展望未来",
+    "structure": "As far as I am concerned, ___. I am firmly convinced that ___ in the years to come.",
+    "example": "As far as I am concerned, education should be reformed. I am firmly convinced that changes will take place in the years to come."
+  },
+  {
+    "id": "t55",
+    "category": "conclusion",
+    "label": "升华主题",
+    "structure": "In a word, ___. What really matters is not ___, but ___.",
+    "example": "In a word, success is not solely measured by wealth. What really matters is not how much you earn, but how much you contribute."
+  },
+  {
+    "id": "t56",
+    "category": "conclusion",
+    "label": "呼吁行动",
+    "structure": "All in all, ___. Let us work together to make ___ a reality.",
+    "example": "All in all, a greener future depends on today's efforts. Let us work together to make sustainability a reality."
+  },
+  {
+    "id": "t57",
+    "category": "conclusion",
+    "label": "辩证总结",
+    "structure": "To sum up, while ___ may have its downsides, I believe that ___ will prove to be a positive force in the long run.",
+    "example": "To sum up, while AI may have its downsides, I believe that technological progress will prove to be a positive force in the long run."
+  }
+]
